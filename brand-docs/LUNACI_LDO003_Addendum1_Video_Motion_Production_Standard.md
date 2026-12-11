@@ -2,7 +2,7 @@
 ## LDO003 — Addendum 1
 
 *Fills the motion-specific gap LDO003 Category 5 leaves open: technical delivery specification, motion-specific shoot briefing, and production-status tracking for video assets*
-*Document Status: Ratified · Revision 1.0 · Effective 2026-09-21 · Approved by: Farshad Zamani, Founder — Patriotic Trade SL*
+*Document Status: Ratified · Revision 1.1 · Effective 2026-09-21 (Rev 1.1 amendment effective 2026-12-11) · Approved by: Farshad Zamani, Founder — Patriotic Trade SL*
 *Drafted 2026-09-21 (v0.1–v0.4), incorporating the redline decisions and open-question resolutions recorded below, prior to ratification.*
 
 ---
@@ -18,6 +18,7 @@
 | Vendor codec dependency resolved (v0.4) | No vendor engaged yet — Section 4's codec/resolution spec stands as the default operational standard, not merely proposed. Revisit only if/when a vendor is engaged and their pipeline conflicts. Resolved Open Question 1. |
 | Retrospective Compilation Film seasonal register resolved (v0.4) | Finished edit graded to Phase 3's own register (Autumn, per LDO005 §10) as a unifying treatment; source footage keeps its original register; LDO005 §5 governs shoots, not retrospective edits, so no exception to §5 is needed. Resolved Open Question 2. |
 | **Addendum ratified (Revision 1.0)** | Approved by Farshad Zamani, Founder — Patriotic Trade SL, 2026-09-21, per the same approval format as LDO004 Addendum 1. |
+| **Amendment Rev 1.1 — Instagram Reels duration ceiling (2026-12-11)** | Reels duration target raised from 8–20s to **8–60s**, to fit Instagram's current ranking of Reels and the episodic LUNACI series (e.g. Episode 3 "Day One", 60s). Only the Instagram Reels row of Section 4 changes; TikTok, LinkedIn, Website and Pinterest targets are unchanged. Authorized by Farshad Zamani, Founder — Patriotic Trade SL. |
 
 *Source: Farshad Zamani, redlines and ratification, 2026-09-21.*
 
@@ -96,7 +97,7 @@ Nothing below restates or overrides these. This addendum operates strictly in th
 
 | Platform / Use | Aspect Ratio | Resolution (master) | Frame Rate | Duration Target | Captions |
 |---|---|---|---|---|---|
-| Instagram Reels | 9:16 | 1080×1920 | 24 or 30fps | 8–20s (LDO002 Template 5 pacing — deliberately shorter than the platform's default allowance) | Burned-in or platform captions, always — sound-off viewing is the majority case |
+| Instagram Reels | 9:16 | 1080×1920 | 24 or 30fps | 8–60s (Amendment Rev 1.1, 2026-12-11; was 8–20s. LDO002 Template 5 pacing still governs edit grammar inside the reel) | Burned-in or platform captions, always — sound-off viewing is the majority case |
 | TikTok | 9:16 | 1080×1920 | 24 or 30fps | 8–15s (Pillar D is presence, not a tutorial — shorter than platform norm by design) | Same as above |
 | LinkedIn native video | 1:1 or 16:9 | 1080×1080 or 1920×1080 | 24 or 30fps | 30–90s (LDO002 Template 6 register — factual, no hook-first editing) | Required — LinkedIn autoplay is sound-off by default |
 | Website hero / Brand Film | 16:9 | 3840×2160 master (4K), 1920×1080 delivery | 24fps (cinematic, matches Character Bible pacing doctrine) | 60–90s per LDO003 §4 Phase 2 spec | Optional — hero context assumes sound-on |

@@ -181,7 +181,7 @@ Body:
 0:08–0:12  [One spoken or on-screen sentence — factual or sensory, never a hook/CTA line]
 0:12–0:15  [Product held steady, or LUNA's expression settles — no swipe-up graphic]
 ```
-*Amended:* the opening window and the "never a hook/CTA line" restriction are amended by LDO002 Addendum 1 (Instagram Distribution Alignment), once ratified. See that file.
+*Amended:* the opening window and the "never a hook/CTA line" restriction are amended by LDO002 Addendum 1 (Instagram Distribution Alignment, ratified 2026-12-12). See that file.
 
 *Note:* this format deliberately resists TikTok's native pacing conventions (fast cuts, hook-in-first-second, trending audio-driven editing). That is intentional per Pillar D — LUNACI is present on the platform, not performing for it.
 

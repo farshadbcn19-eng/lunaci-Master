@@ -2,7 +2,7 @@
 ## LDO002 — Addendum 1
 
 *Aligns LDO002 Template 5 (TikTok / Reels Script) and the Instagram caption practice with how Instagram distributes Reels and how the LUNACI audience actually behaved on Season 1, Episodes 1–2 — without changing any brand invariant.*
-*Document Status: DRAFT — pending founder ratification · Revision 1.0 · Drafted 2026-12-12*
+*Document Status: Ratified · Revision 1.0 · Effective 2026-12-12 · Approved by: Farshad Zamani, Founder — Patriotic Trade SL*
 *Evidence base: LUNACI Barcelona Instagram insights, 1–11 December 2026 (via Windsor.ai), summarized in Section 3.*
 
 ---
@@ -201,5 +201,5 @@ This addendum is subordinate to, and may never override:
 Where this addendum and any document above conflict, the document above governs.
 
 ---
-**STATUS: DRAFT — pending ratification by Farshad Zamani, Founder — Patriotic Trade SL.**
+**STATUS: RATIFIED. Approved by Farshad Zamani, Founder — Patriotic Trade SL, 2026-12-12.**
 **END OF LDO002 ADDENDUM 1 — INSTAGRAM DISTRIBUTION ALIGNMENT**

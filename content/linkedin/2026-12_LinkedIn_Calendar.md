@@ -10,8 +10,8 @@ Every post: one banner (1200×1200, `banners/`), founder approval before publish
 | 2 | Thu 17 Dec | House · Investor | A house, not a product line: one value governs every decision | A house, not a product line. | Approved · scheduled |
 | 3 | Tue 22 Dec | Brand · C | Cinderella was always valuable: reveal, not create | She was always valuable. | Approved · scheduled |
 | 4 | Wed 23 Dec | House · Investor | Brand governance as an asset: a written, locked system that scales across markets | Written down. Locked. Applied everywhere. | Approved · scheduled |
-| 5 | Tue 29 Dec | Brand · C | LUNA: a permanent Muse, not a campaign face | A presence, not a campaign. | Draft ready, banner ready |
-| 6 | Wed 30 Dec | House · Investor | Year-end: what the house decided not to do in 2026 | What we chose not to do. | Draft ready, banner ready |
+| 5 | Tue 29 Dec | Brand · C | LUNA: a permanent Muse, not a campaign face | A presence, not a campaign. | Approved · scheduled |
+| 6 | Wed 30 Dec | House · Investor | Year-end: what the house decided not to do in 2026 | What we chose not to do. | Approved · scheduled |
 | 7 | Tue 5 Jan | Brand · B | Fifteen products, four categories: a short line is a decision | Fifteen products. Four categories. | Planned |
 | 8 | Thu 7 Jan | House · Investor | Our view of the market: quiet luxury in colour cosmetics, presence over appearance | Presence over appearance. | Planned (no market figures without a verified source) |
 

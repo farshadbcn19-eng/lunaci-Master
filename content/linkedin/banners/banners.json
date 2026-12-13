@@ -126,5 +126,57 @@
     "bg": "#2A1D17",
     "ink": "#F3ECE2",
     "muted": "#B39C87"
+  },
+  {
+    "file": "2026-12-15_brand_vaqar_v4.png",
+    "kicker": "The LUNACI philosophy",
+    "headline": "Nothing she does not already have.",
+    "sub": "VAQAR\u2122 \u2014 quiet dignity.",
+    "size": 50,
+    "photo": "content/linkedin/images/post1_luna_winter.jpg",
+    "pos": "center 30%",
+    "layout": "top",
+    "bg": "#F1ECE4",
+    "ink": "#22201F",
+    "muted": "#7D776F"
+  },
+  {
+    "file": "2026-12-17_house_governance_v4.png",
+    "kicker": "How the house is built",
+    "headline": "A house, not a product line.",
+    "sub": "One value. Every decision.",
+    "size": 50,
+    "photo": "content/linkedin/images/post2_atelier_winter.png",
+    "pos": "center 55%",
+    "layout": "top",
+    "bg": "#D8DADA",
+    "ink": "#22201F",
+    "muted": "#5F6466"
+  },
+  {
+    "file": "2026-12-22_brand_cinderella_v4.png",
+    "kicker": "The LUNACI philosophy",
+    "headline": "She was always valuable.",
+    "sub": "LUNACI reveals. It does not create.",
+    "size": 54,
+    "photo": "content/linkedin/images/post3_luna_winter.jpg",
+    "pos": "center 60%",
+    "layout": "left",
+    "bg": "#1F242B",
+    "ink": "#F1ECE4",
+    "muted": "#A7ADB4"
+  },
+  {
+    "file": "2026-12-23_house_written_v4.png",
+    "kicker": "How the house is built",
+    "headline": "Written down. Locked. Applied everywhere.",
+    "sub": "Discipline is quiet. It is also what lasts.",
+    "size": 46,
+    "photo": "content/linkedin/images/post4_ledger_winter.png",
+    "pos": "center 55%",
+    "layout": "top",
+    "bg": "#3A1F1F",
+    "ink": "#F1ECE4",
+    "muted": "#C4A69E"
   }
 ]

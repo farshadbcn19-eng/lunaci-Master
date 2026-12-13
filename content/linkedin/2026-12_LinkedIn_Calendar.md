@@ -1,0 +1,49 @@
+# LUNACI Barcelona — LinkedIn Calendar, Day 91–118 (Weeks 1–4)
+
+Governed by: LDO004 + Addendum 2 (2026-12-13). Two goals: introduce the brand, and build investor credibility.
+Rhythm: **Tuesday = Brand** (Pillar C/B) · **Thursday = House & Investor** (governance, discipline, market thesis).
+Every post: one banner (1200×1200, `banners/`), founder approval before publishing, no hashtags, no exclamation marks.
+
+| # | Date | Track | Topic | Banner headline | Status |
+|---|---|---|---|---|---|
+| 1 | Tue 15 Dec | Brand · C | Vaqar: LUNACI adds nothing she does not already have | Nothing she does not already have. | Draft ready, banner ready |
+| 2 | Thu 17 Dec | House · Investor | A house, not a product line: one value governs every decision | A house, not a product line. | Draft ready, banner ready |
+| 3 | Tue 22 Dec | Brand · C | Cinderella was always valuable: reveal, not create | She was always valuable. | Planned |
+| 4 | Wed 23 Dec | House · Investor | Brand governance as an asset: a written, locked system that scales across markets | Written down. Locked. Applied everywhere. | Planned |
+| 5 | Tue 29 Dec | Brand · C | LUNA: a permanent Muse, not a campaign face | A presence, not a campaign. | Planned (approved LUNA image needed for later posts) |
+| 6 | Wed 30 Dec | House · Investor | Year-end: what the house decided not to do in 2026 | What we chose not to do. | Planned |
+| 7 | Tue 5 Jan | Brand · B | Fifteen products, four categories: a short line is a decision | Fifteen products. Four categories. | Planned |
+| 8 | Thu 7 Jan | House · Investor | Our view of the market: quiet luxury in colour cosmetics, presence over appearance | Presence over appearance. | Planned (no market figures without a verified source) |
+
+24 Dec and 31 Dec were moved one day earlier.
+
+## Investor-track rules (Addendum 2 §5)
+- No funding round, valuation, share offer, expected return or investment terms in public posts.
+- Figures (revenue, growth, market size) only with a verified source and legal review.
+- Credibility is shown through discipline and knowledge, not claims (LMB-003).
+
+---
+
+## Post 1 — Tue 15 Dec · Brand · Pillar C
+Banner: `banners/2026-12-15_brand_vaqar.png`
+
+> We are often asked what LUNACI adds to a woman.
+>
+> Nothing she does not already have.
+>
+> Vaqar — quiet dignity — is not something a product can give. It is a presence that already exists, and that excess tends to cover. Our work is to make less noise around it.
+>
+> Every LUNACI product answers one question before it earns its place: does this increase Vaqar?
+>
+> If the answer is no, it is not made.
+
+## Post 2 — Thu 17 Dec · House & Investor
+Banner: `banners/2026-12-17_house_governance.png`
+
+> LUNACI Barcelona is built as a house, not a product line.
+>
+> The difference is governance. Before a product reaches the line, it answers to one value — Vaqar, quiet dignity — and that value governs every decision: formulation, packaging, image, language.
+>
+> The rule is written down, locked, and applied the same way wherever the brand appears. It is what allows a small team in Barcelona to build something meant to outlast trends.
+>
+> Presence over appearance. Refinement over display. Timeless over trend.

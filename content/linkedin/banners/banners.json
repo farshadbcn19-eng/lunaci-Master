@@ -204,5 +204,31 @@
     "bg": "#3A1F1F",
     "ink": "#F1ECE4",
     "muted": "#C4A69E"
+  },
+  {
+    "file": "2026-12-29_brand_luna_v1.png",
+    "kicker": "LUNA \u00b7 The LUNACI muse",
+    "headline": "A presence, not a campaign.",
+    "sub": "Fewer things, held longer.",
+    "size": 50,
+    "photo": "content/linkedin/images/post5_luna_newyear.jpg",
+    "pos": "center 40%",
+    "layout": "top",
+    "bg": "#1F242B",
+    "ink": "#F1ECE4",
+    "muted": "#A7ADB4"
+  },
+  {
+    "file": "2026-12-30_house_notdone_v1.png",
+    "kicker": "How the house is built",
+    "headline": "What we chose not to do.",
+    "sub": "Consistency cannot be bought later.",
+    "size": 50,
+    "photo": "content/linkedin/images/post6_yearend.png",
+    "pos": "center 50%",
+    "layout": "top",
+    "bg": "#F1ECE4",
+    "ink": "#22201F",
+    "muted": "#7D776F"
   }
 ]

@@ -8,10 +8,10 @@ Every post: one banner (1200×1200, `banners/`), founder approval before publish
 |---|---|---|---|---|---|
 | 1 | Tue 15 Dec | Brand · C | Vaqar: LUNACI adds nothing she does not already have | Nothing she does not already have. | Approved · scheduled |
 | 2 | Thu 17 Dec | House · Investor | A house, not a product line: one value governs every decision | A house, not a product line. | Approved · scheduled |
-| 3 | Tue 22 Dec | Brand · C | Cinderella was always valuable: reveal, not create | She was always valuable. | Draft ready, banner ready |
-| 4 | Wed 23 Dec | House · Investor | Brand governance as an asset: a written, locked system that scales across markets | Written down. Locked. Applied everywhere. | Draft ready, banner ready |
-| 5 | Tue 29 Dec | Brand · C | LUNA: a permanent Muse, not a campaign face | A presence, not a campaign. | Planned (approved LUNA image needed for later posts) |
-| 6 | Wed 30 Dec | House · Investor | Year-end: what the house decided not to do in 2026 | What we chose not to do. | Planned |
+| 3 | Tue 22 Dec | Brand · C | Cinderella was always valuable: reveal, not create | She was always valuable. | Approved · scheduled |
+| 4 | Wed 23 Dec | House · Investor | Brand governance as an asset: a written, locked system that scales across markets | Written down. Locked. Applied everywhere. | Approved · scheduled |
+| 5 | Tue 29 Dec | Brand · C | LUNA: a permanent Muse, not a campaign face | A presence, not a campaign. | Draft ready, banner ready |
+| 6 | Wed 30 Dec | House · Investor | Year-end: what the house decided not to do in 2026 | What we chose not to do. | Draft ready, banner ready |
 | 7 | Tue 5 Jan | Brand · B | Fifteen products, four categories: a short line is a decision | Fifteen products. Four categories. | Planned |
 | 8 | Thu 7 Jan | House · Investor | Our view of the market: quiet luxury in colour cosmetics, presence over appearance | Presence over appearance. | Planned (no market figures without a verified source) |
 
@@ -73,3 +73,27 @@ Banner: `banners/2026-12-23_house_written_v5.png`
 > For a house that intends to grow across markets, this is not paperwork. It is how the brand stays the same brand as more people build it.
 >
 > Discipline is quiet. It is also what lasts.
+
+## Post 5 — Tue 29 Dec · Brand · Pillar C (New Year's Eve mood)
+Banner: `banners/2026-12-29_brand_luna_v1.png`
+
+> LUNA is not the face of a campaign.
+>
+> Campaigns end. She does not.
+>
+> She is the permanent muse of LUNACI — a continuous presence, not a seasonal one. She does not perform for the camera. She is simply there, the way presence is: noticed quietly, remembered later.
+>
+> As the year closes, it is the only resolution we keep: fewer things, held longer.
+>
+> AI-created visual featuring LUNA, the official digital muse of LUNACI.
+
+## Post 6 — Wed 30 Dec · House & Investor (year-end)
+Banner: `banners/2026-12-30_house_notdone_v1.png`
+
+> What we chose not to do in 2026.
+>
+> We did not widen the line beyond fifteen products. We did not follow a trend because it was moving fast. We did not publish anything that could carry another brand's name as easily as ours.
+>
+> Each of those was a decision with a cost. Each was also an investment in the one thing a luxury house cannot buy later: consistency.
+>
+> We enter 2027 with the same value we started with. That is the plan.

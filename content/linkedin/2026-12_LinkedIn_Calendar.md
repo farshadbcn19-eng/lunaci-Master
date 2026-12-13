@@ -6,10 +6,10 @@ Every post: one banner (1200×1200, `banners/`), founder approval before publish
 
 | # | Date | Track | Topic | Banner headline | Status |
 |---|---|---|---|---|---|
-| 1 | Tue 15 Dec | Brand · C | Vaqar: LUNACI adds nothing she does not already have | Nothing she does not already have. | Draft ready, banner ready |
-| 2 | Thu 17 Dec | House · Investor | A house, not a product line: one value governs every decision | A house, not a product line. | Draft ready, banner ready |
-| 3 | Tue 22 Dec | Brand · C | Cinderella was always valuable: reveal, not create | She was always valuable. | Planned |
-| 4 | Wed 23 Dec | House · Investor | Brand governance as an asset: a written, locked system that scales across markets | Written down. Locked. Applied everywhere. | Planned |
+| 1 | Tue 15 Dec | Brand · C | Vaqar: LUNACI adds nothing she does not already have | Nothing she does not already have. | Approved · scheduled |
+| 2 | Thu 17 Dec | House · Investor | A house, not a product line: one value governs every decision | A house, not a product line. | Approved · scheduled |
+| 3 | Tue 22 Dec | Brand · C | Cinderella was always valuable: reveal, not create | She was always valuable. | Draft ready, banner ready |
+| 4 | Wed 23 Dec | House · Investor | Brand governance as an asset: a written, locked system that scales across markets | Written down. Locked. Applied everywhere. | Draft ready, banner ready |
 | 5 | Tue 29 Dec | Brand · C | LUNA: a permanent Muse, not a campaign face | A presence, not a campaign. | Planned (approved LUNA image needed for later posts) |
 | 6 | Wed 30 Dec | House · Investor | Year-end: what the house decided not to do in 2026 | What we chose not to do. | Planned |
 | 7 | Tue 5 Jan | Brand · B | Fifteen products, four categories: a short line is a decision | Fifteen products. Four categories. | Planned |
@@ -47,3 +47,25 @@ Banner: `banners/2026-12-17_house_governance.png`
 > The rule is written down, locked, and applied the same way wherever the brand appears. It is what allows a small team in Barcelona to build something meant to outlast trends.
 >
 > Presence over appearance. Refinement over display. Timeless over trend.
+
+## Post 3 — Tue 22 Dec · Brand · Pillar C
+Banner: `banners/2026-12-22_brand_cinderella.png`
+
+> There is a version of the Cinderella story we return to often.
+>
+> She was not changed by the evening. She was always valuable — the evening only made it visible.
+>
+> That is the work LUNACI exists to do. Not to create beauty, but to reveal what was already there, quietly enough to be remembered rather than noticed.
+>
+> Every woman is seen. But your presence is remembered.
+
+## Post 4 — Wed 23 Dec · House & Investor
+Banner: `banners/2026-12-23_house_written.png`
+
+> Many brands keep their identity in the heads of a few people. LUNACI keeps it in writing.
+>
+> The definition of Vaqar is locked. The words we use — and the ones we never use — are documented. Every image, every product and every sentence is checked against the same rule before it is released.
+>
+> For a house that intends to grow across markets, this is not paperwork. It is how the brand stays the same brand as more people build it.
+>
+> Discipline is quiet. It is also what lasts.

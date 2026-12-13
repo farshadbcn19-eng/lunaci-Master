@@ -25,7 +25,7 @@ Every post: one banner (1200×1200, `banners/`), founder approval before publish
 ---
 
 ## Post 1 — Tue 15 Dec · Brand · Pillar C
-Banner: `banners/2026-12-15_brand_vaqar.png`
+Banner: `banners/2026-12-15_brand_vaqar_v3.png`
 
 > We are often asked what LUNACI adds to a woman.
 >
@@ -36,9 +36,11 @@ Banner: `banners/2026-12-15_brand_vaqar.png`
 > Every LUNACI product answers one question before it earns its place: does this increase Vaqar?
 >
 > If the answer is no, it is not made.
+>
+> AI-created visual featuring LUNA, the official digital muse of LUNACI.
 
 ## Post 2 — Thu 17 Dec · House & Investor
-Banner: `banners/2026-12-17_house_governance.png`
+Banner: `banners/2026-12-17_house_governance_v3.png`
 
 > LUNACI Barcelona is built as a house, not a product line.
 >
@@ -49,7 +51,7 @@ Banner: `banners/2026-12-17_house_governance.png`
 > Presence over appearance. Refinement over display. Timeless over trend.
 
 ## Post 3 — Tue 22 Dec · Brand · Pillar C
-Banner: `banners/2026-12-22_brand_cinderella.png`
+Banner: `banners/2026-12-22_brand_cinderella_v3.png`
 
 > There is a version of the Cinderella story we return to often.
 >
@@ -58,9 +60,11 @@ Banner: `banners/2026-12-22_brand_cinderella.png`
 > That is the work LUNACI exists to do. Not to create beauty, but to reveal what was already there, quietly enough to be remembered rather than noticed.
 >
 > Every woman is seen. But your presence is remembered.
+>
+> AI-created visual featuring LUNA, the official digital muse of LUNACI.
 
 ## Post 4 — Wed 23 Dec · House & Investor
-Banner: `banners/2026-12-23_house_written.png`
+Banner: `banners/2026-12-23_house_written_v3.png`
 
 > Many brands keep their identity in the heads of a few people. LUNACI keeps it in writing.
 >

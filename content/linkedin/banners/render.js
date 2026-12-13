@@ -30,6 +30,7 @@ img{width:${b.photo ? 130 : 170}px;align-self:flex-start;margin-left:-22px;margi
   const br = await chromium.launch();
   const p = await br.newPage({ viewport: { width: 1200, height: 1200 } });
   for (const b of banners) {
+    if (b.photo && !fs.existsSync(path.join(root, b.photo))) { console.log('skip (no photo)', b.file); continue; }
     await p.setContent(html(b), { waitUntil: 'load' });
     await p.evaluate(() => document.fonts.ready);
     await p.screenshot({ path: path.join(__dirname, b.file) });

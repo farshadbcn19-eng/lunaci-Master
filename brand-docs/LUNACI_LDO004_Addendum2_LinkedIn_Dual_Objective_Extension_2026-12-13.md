@@ -34,7 +34,9 @@ Addendum 1 (2026-09-13) expired at Day 90 (2026-12-12). This addendum records tw
 - **No generic B2B/trade tone** (unchanged from Addendum 1). Investor posts speak in the same Vaqar voice as brand posts.
 - **No financial promotion.** No public mention of funding rounds, valuation, share offers, expected returns or investment terms. Any post that names figures (revenue, growth, market size, funding) needs verified sources and legal review before publication.
 - **No invented traction.** Only facts that can be verified (15 SKUs; four categories; formulated in Barcelona; team size as listed on the page).
-- Banner standard: background `#0B0B0B`; ivory typography; gold appears once (the logo) and is never used as a fill; Trade Gothic LT Std Extended for headlines; no AI-generated faces or altered product imagery (LDO006).
+- Banner standard: Trade Gothic LT Std Extended for headlines, Helvetica for body; gold appears once (the logo) and is never used as a fill. **Colour exception (founder decision, 2026-12-13):** LinkedIn banners may use photography plus a text panel in the LDO005 Mediterranean palette (warm ivory, pale stone, pale terracotta, deep espresso) instead of `#0B0B0B` only. This exception covers LinkedIn banners only; the website keeps `#0B0B0B`.
+- AI imagery follows LDO006: LUNA rendered with natural styling only (no defined lip colour, lash volume or nail lacquer); no AI image may show colour, coverage or texture payoff on skin, lip, lash, brow or nail (Tier 3 — photography only); product packaging is never AI-generated or altered.
+- **AI disclosure (LDO006 §5):** any post whose banner shows LUNA carries the line "AI-created visual featuring LUNA, the official digital muse of LUNACI." at the end of the post text, plus LinkedIn's native AI label where available.
 - Every post is approved by the founder in writing before publication. Comment response time: 48 hours (LDO007).
 
 ## 6. Review Trigger

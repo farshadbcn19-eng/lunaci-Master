@@ -51,7 +51,7 @@ Banner: `banners/2026-12-17_house_governance_v4.png`
 > Presence over appearance. Refinement over display. Timeless over trend.
 
 ## Post 3 — Tue 22 Dec · Brand · Pillar C
-Banner: `banners/2026-12-22_brand_cinderella_v4.png`
+Banner: `banners/2026-12-22_brand_cinderella_v5.png`
 
 > There is a version of the Cinderella story we return to often.
 >
@@ -64,7 +64,7 @@ Banner: `banners/2026-12-22_brand_cinderella_v4.png`
 > AI-created visual featuring LUNA, the official digital muse of LUNACI.
 
 ## Post 4 — Wed 23 Dec · House & Investor
-Banner: `banners/2026-12-23_house_written_v4.png`
+Banner: `banners/2026-12-23_house_written_v5.png`
 
 > Many brands keep their identity in the heads of a few people. LUNACI keeps it in writing.
 >

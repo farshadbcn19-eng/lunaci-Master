@@ -178,5 +178,31 @@
     "bg": "#3A1F1F",
     "ink": "#F1ECE4",
     "muted": "#C4A69E"
+  },
+  {
+    "file": "2026-12-22_brand_cinderella_v5.png",
+    "kicker": "The LUNACI philosophy",
+    "headline": "She was always valuable.",
+    "sub": "LUNACI reveals. It does not create.",
+    "size": 54,
+    "photo": "content/linkedin/images/post3_luna_christmas.jpg",
+    "pos": "85% 50%",
+    "layout": "left",
+    "bg": "#1F242B",
+    "ink": "#F1ECE4",
+    "muted": "#A7ADB4"
+  },
+  {
+    "file": "2026-12-23_house_written_v5.png",
+    "kicker": "How the house is built",
+    "headline": "Written down. Locked. Applied everywhere.",
+    "sub": "Discipline is quiet. It is also what lasts.",
+    "size": 46,
+    "photo": "content/linkedin/images/post4_ledger_christmas.png",
+    "pos": "center 50%",
+    "layout": "top",
+    "bg": "#3A1F1F",
+    "ink": "#F1ECE4",
+    "muted": "#C4A69E"
   }
 ]

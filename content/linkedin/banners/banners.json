@@ -230,5 +230,31 @@
     "bg": "#F1ECE4",
     "ink": "#22201F",
     "muted": "#7D776F"
+  },
+  {
+    "file": "2027-01-05_brand_fifteen_v1.png",
+    "kicker": "A new year \u00b7 The collection",
+    "headline": "Fifteen products. Four categories.",
+    "sub": "Lips. Eyes. Face. Nails.",
+    "size": 48,
+    "photo": "content/linkedin/images/post7_products_real.jpg",
+    "pos": "center",
+    "layout": "top",
+    "bg": "#F1ECE4",
+    "ink": "#22201F",
+    "muted": "#7D776F"
+  },
+  {
+    "file": "2027-01-07_house_market_v1.png",
+    "kicker": "Our view of the market",
+    "headline": "Presence over appearance.",
+    "sub": "Products for the woman who is already there.",
+    "size": 50,
+    "photo": "content/linkedin/images/post8_january.png",
+    "pos": "center 50%",
+    "layout": "top",
+    "bg": "#1F242B",
+    "ink": "#F1ECE4",
+    "muted": "#A7ADB4"
   }
 ]

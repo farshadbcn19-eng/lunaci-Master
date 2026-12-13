@@ -8,11 +8,11 @@
 
 ## 1. Purpose
 
-Addendum 1 (2026-09-13) expired at Day 90 (2026-12-12). This addendum records two founder decisions taken on 2026-12-13 so they are auditable governance decisions, not undocumented drift.
+Addendum 1 (2026-09-13) expired at the end of Day 90 (2026-12-11; Day 1 = 2026-09-13). This addendum records two founder decisions taken on 2026-12-13 so they are auditable governance decisions, not undocumented drift.
 
 ## 2. Decisions
 
-1. **Cadence extended:** 2 posts per week continues for Day 91–180 (2026-12-13 to approx. 2027-06-11).
+1. **Cadence extended:** 2 posts per week continues for Day 91–180 (2026-12-12 to 2027-03-11; ratified 2026-12-13).
 2. **Objective made explicit as dual:** the LinkedIn Company Page serves (a) brand introduction and (b) investor credibility — positioning LUNACI Barcelona as a disciplined, governable luxury house worth long-term partnership.
 3. **Every post carries one banner image**, produced to the banner standard in §5.
 

@@ -216,3 +216,5 @@ Subtitle: Dad was right. It was all still here.
 > - **کارت پایانی:** مثل اپیزودهای ۱ تا ۳، لوگوی اصلی LUNACI (L طلایی، LUNACI، BARCELONA) از فایل بارگذاری‌شده در OpenArt (`5y5glirvZPZCceCVWHqe`، «Lunaci background black») روی زمینهٔ #0B0B0B قرار گرفت. زیر لوگو: «Episodio 5 · viernes» و «AI-generated content». لوگو بدون هیچ تغییری در رنگ یا شکل استفاده شده است.
 > - **نسخهٔ تدوین:** `Lunaci/ep4/LUNACI_Ep4_El_Archivo_v5_MusicB_Logo.mp4` (۵۳ ثانیه، فقط محلی).
 > - **باقی‌مانده:** یکدست‌سازی رنگ، فونت Trade Gothic برای متن کارت پایانی، بازبینی اسپانیایی توسط یک گویشور بومی.
+
+> **✅ تأیید نهایی بنیان‌گذار (۱۶ دسامبر ۲۰۲۶):** اپیزود ۴ «El archivo» تأیید شد. فایل نهایی: `Lunaci/ep4/LUNACI_Ep4_El_Archivo_FINAL.mp4` (۵۳ ثانیه، موسیقی B، کارت پایانی با لوگوی LUNACI). آمادهٔ انتشار طبق تقویم: جمعه ساعت ۲۰:۰۰ به وقت مادرید.

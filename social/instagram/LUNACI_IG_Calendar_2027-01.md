@@ -99,6 +99,7 @@ Mediterranean beauty house · Barcelona
 
 ### جمعه ۸ ژانویه · ۲۰:۰۰ · ریل · C · **اپیزود ۴ «El archivo»**
 کپشن و جزئیات: سند داستان، اپیزود ۴.
+✅ ویدیو تأیید نهایی شد (۱۶ دسامبر ۲۰۲۶): `Lunaci/ep4/LUNACI_Ep4_El_Archivo_FINAL.mp4`، ۵۳ ثانیه.
 
 ### یکشنبه ۱۰ ژانویه · استوری
 «¿Qué guardarías tú de tu propia historia? / What would you keep from your own story?»

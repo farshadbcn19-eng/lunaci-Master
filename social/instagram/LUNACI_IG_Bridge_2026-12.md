@@ -6,7 +6,7 @@ Time zone: Europe/Madrid.
 
 | Date | Format | Asset | Status |
 |---|---|---|---|
-| Fri 18 Dec, 20:00 | Reel 24 s | `LUNACI_Recap_Ep1-3_2026-12-18.mp4` | Ready |
+| Fri 18 Dec, 20:00 | Reel 21 s | `LUNACI_Recap_Ep1-3_2026-12-18_v2.mp4` | v2 for review |
 | Sun 20 Dec | Story + question sticker | `LUNACI_2026-12-20_story_question.png` | Ready |
 | Mon 21 Dec | Single photo (AI) | `LUNACI_2026-12-21_photo_optionA.jpg` / `optionB.jpg` (Seedream 5.5, history 7Z9bwix6cdbXCEdq2NbM) | Choose A/B |
 | Thu 24 Dec | Post | `LUNACI_2026-12-24_holiday.png` | Ready |
@@ -54,3 +54,11 @@ EN: What matters is not announced. It is remembered. Thank you for being here in
 - Recap reuses Ep4 alternate music A (zero cost); teaser uses approved Ep4 music B (the Ep4 theme).
 - Question stories: add the IG question sticker in the empty space. Dec 27 question differs from the Jan 31 one.
 - Captions avoid "permiso/permission" framing (VAQAR Locked Definition). Native Spanish review still recommended.
+
+## Recap reel v2 (16 Dec, after founder review)
+- v1 rejected: Ep2 shot used a rejected take with a skirt (Ep2 lock: Luna always trousers, never skirt); music too sad; weak hook.
+- Hook checked with instagram-agent `ig-reel` hookscore: "Before you watch episode 4 on Friday, watch this." 84.4 STRONG (v1 hook "Episode 1. The return." 48.2). On screen: «ANTES DEL VIERNES: MIRA ESTO».
+- Beat sheet (`beats.py`): 9 beats, ~21 s, every beat ≤3 s, loop on "episode 4 / Friday". All text inside the safe zone (y 230–1440, right 230 px clear).
+- Ep2 Luna shot replaced with OpenArt clip d5777feb (black suit, cream satin top, black trousers).
+- New music: OpenArt text-to-music history xIHaf8MxfhGrCxjwyvts (80 credits), pizzicato strings + piano, ~108 BPM, major-key Spanish colour. Local copy `Lunaci/bridge/Recap_Music_v2.mp3`.
+- Reach baseline (Windsor, 16 Dec): Ep1 352 · Ep2a 348 · Ep2b 317 · Ep3 206 · repost 53. Estimate for the recap: 200–350 (no tool predicts views; hookscore only screens hook quality).

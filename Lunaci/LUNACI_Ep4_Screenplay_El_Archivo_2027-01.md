@@ -218,3 +218,40 @@ Subtitle: Dad was right. It was all still here.
 > - **باقی‌مانده:** یکدست‌سازی رنگ، فونت Trade Gothic برای متن کارت پایانی، بازبینی اسپانیایی توسط یک گویشور بومی.
 
 > **✅ تأیید نهایی بنیان‌گذار (۱۶ دسامبر ۲۰۲۶):** اپیزود ۴ «El archivo» تأیید شد. فایل نهایی: `Lunaci/ep4/LUNACI_Ep4_El_Archivo_FINAL.mp4` (۵۳ ثانیه، موسیقی B، کارت پایانی با لوگوی LUNACI). آمادهٔ انتشار طبق تقویم: جمعه ساعت ۲۰:۰۰ به وقت مادرید.
+
+## نسخهٔ ۶ برای انتشار (۱۶ دسامبر ۲۰۲۶، بعد از بازبینی با instagram-agent)
+فایل: `Lunaci/ep4/LUNACI_Ep4_El_Archivo_v6.mp4` (فقط محلی) · 1080×1920 · 30fps · ۳۴ ثانیه · ‎-15.6 LUFS، پیک ‎-1.5 dBTP.
+
+| # | ثانیه | تصویر | متن روی تصویر |
+|---|---|---|---|
+| ۱ | ۰ تا ۲ | درِ جعبه بلند می‌شود (حرکت از فریم اول) | «LO QUE SU PADRE GUARDÓ» · You never saw what her father left in Barcelona. |
+| ۲ | ۲ تا ۵٫۹ | چهرهٔ لونا، کلیپ خام بدون زیرنویس سوخته، زوم آهسته | زیرنویس در محدودهٔ امن: Dad was right. / It was all still here. |
+| ۳ | ۵٫۹ تا ۹٫۴ | انباری | — |
+| ۴ | ۹٫۴ تا ۱۲٫۴ | دست داخل جعبه | — |
+| ۵ | ۱۲٫۴ تا ۱۵٫۴ | مداد چشم LUNACI (قاب واقعی محصول) | — |
+| ۶ | ۱۵٫۴ تا ۱۹٫۴ | روی پارکت، ورق زدن | — |
+| ۷ | ۱۹٫۴ تا ۲۲٫۴ | تلفن | — |
+| ۸ | ۲۲٫۴ تا ۲۶٫۴ | آخرین صفحه | — |
+| ۹ | ۲۶٫۴ تا ۳۰٫۴ | بستن دفتر، لبخند | — |
+| ۱۰ | ۳۰٫۴ تا ۳۴ | کارت پایانی: لوگو · «Lo que guardó, sigue aquí.» · Episodio 5 · Viernes 25 de diciembre · 20:00 · افشای AI | loop با کلمهٔ «guardó» |
+
+- همهٔ نماها ≤ ۴ ثانیه؛ نماهای ثابت زوم دیجیتال آهسته (۴ تا ۶٪) گرفتند. هیچ کلیپ تازه‌ای ساخته نشد؛ همان نماهای تأییدشده.
+- موسیقی: همان نسخهٔ B تأییدشده، از ثانیهٔ ۱۶ قطعه شروع می‌شود تا صدا از فریم اول حضور داشته باشد و با پایان طبیعی قطعه روی کارت پایانی بسته شود. زیر جملهٔ لونا پایین می‌آید.
+- امتیازها (instagram-agent): قلاب ۴۰٫۸ → ۷۷٫۸ STRONG · loop دارد · کپشن READY (یک دعوت به گفت‌وگو، ۴ هشتگ، افشای AI).
+- نسخهٔ ۵ (`LUNACI_Ep4_El_Archivo_FINAL.mp4`) به‌عنوان آرشیو می‌ماند.
+
+### کپشن نسخهٔ ۶
+```
+¿Qué guardarías tú de tu propia historia? Te leemos en comentarios.
+
+Episodio 4 · El archivo. Lo que su padre guardó en Barcelona seguía aquí. Nadie tuvo que anunciarlo.
+
+What would you keep from your own story? Tell us in the comments.
+Episode 4 · The Archive. Everything her father kept in Barcelona was still here.
+
+Película generada con IA, con LUNA, la musa digital oficial de LUNACI.
+AI-generated film featuring LUNA, the official digital muse of LUNACI.
+
+#LUNACI #TheLUNACIUniverse #Barcelona #AIFilm
+```
+برچسب «AI info» اینستاگرام روشن.

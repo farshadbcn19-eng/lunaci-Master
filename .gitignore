@@ -31,3 +31,6 @@ output/
 # agent-skills hook caches (local runtime state)
 .claude/sdd-cache/
 .claude/.simplify-ignore-cache/
+
+# Working video renders (large binaries; masters live in OpenArt)
+Lunaci/ep*/*.mp4

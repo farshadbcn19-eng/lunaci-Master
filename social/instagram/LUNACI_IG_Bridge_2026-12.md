@@ -10,7 +10,7 @@ Time zone: Europe/Madrid.
 |---|---|---|---|
 | Thu 17 Dec | Story 21 s (recap Ep1–3) | `LUNACI_Story_Recap_Ep1-3_2026-12-17.mp4` | Ready |
 | Fri 18 Dec, morning | Story 10 s (Ep4 teaser, "Hoy · 20:00") | `LUNACI_Story_Teaser_Ep4_2026-12-18.mp4` | Ready |
-| **Fri 18 Dec, 20:00** | **Reel · Episode 4 «El archivo»** | `Lunaci/ep4/LUNACI_Ep4_El_Archivo_v6.mp4` (34 s, 1080×1920) | v6 for review |
+| **Fri 18 Dec, 20:00** | **Reel · Episode 4 «El archivo»** | `Lunaci/ep4/LUNACI_Ep4_El_Archivo_v7.mp4` (43.5 s, 1080×1920) | v7 for review (v6 34 s kept as fallback) |
 | Sun 20 Dec | Story + question sticker | `LUNACI_2026-12-20_story_question.png` | Ready |
 | Mon 21 Dec | Single photo (AI) | `LUNACI_2026-12-21_photo_optionA.jpg` / `optionB.jpg` | Choose A/B |
 | Wed 23 Dec | Short reel from Ep4 | — | To build |

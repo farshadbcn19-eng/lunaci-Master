@@ -5,6 +5,8 @@
 *داستان اپیزودها: `Lunaci/LUNACI_Season1_Ep4-7_Story_Outline_2027-01.md`*
 *هر پست قبل از انتشار از `LDO001` (چک‌لیست تأیید برند) عبور می‌کند.*
 
+> **تغییر ۱۶ دسامبر ۲۰۲۶ (تصمیم بنیان‌گذار):** هر هفته یک اپیزود، بدون وقفه. اپیزود ۴ از ۸ ژانویه به **۱۸ دسامبر** آمد؛ اپیزود ۵ در ۲۵ دسامبر و اپیزود ۶ در ۱ ژانویه. در ژانویه: ۸ ژانویه اپیزود ۷، ۱۵ ژانویه اپیزود ۸، ۲۲ ژانویه اپیزود ۹، ۲۹ ژانویه اپیزود ۱۰. جدول کامل: `social/instagram/LUNACI_IG_Weekly_Episodes_S1.md`.
+
 **تغییر نسبت به پیش‌نویس ۱:** ریل‌های محصول حذف شدند. محور ریل‌ها حالا سری فیلم «LUNACI Universe» است: هر جمعه ساعت ۲۰:۰۰ یک اپیزود جدید (تصمیم ۱۶ دسامبر ۲۰۲۶).
 
 ## خط پایهٔ مخاطب (Windsor، ۱۶ دسامبر ۲۰۲۶)
@@ -84,8 +86,8 @@ Mediterranean beauty house · Barcelona
   No traducimos la palabra. Ninguna otra la contiene entera.
   En las próximas semanas, mostraremos cómo se ve.
 
-### چهارشنبه ۶ ژانویه · ریل کوتاه · D · از اپیزود ۳
-**ریل:** تدوین تازه از لحظهٔ پارکت در اپیزود ۳ «روز اول». ۱۵ تا ۲۰ ثانیه. چهرهٔ لونا تا ثانیهٔ ۲ دیده شود.
+### چهارشنبه ۶ ژانویه · ریل کوتاه · D · از اپیزود ۶
+**ریل:** تدوین تازه از اپیزود ۶ «El oficio» (پخش ۱ ژانویه). ۱۵ تا ۲۰ ثانیه. چهرهٔ لونا تا ثانیهٔ ۲ دیده شود. *(کپشن زیر مال نسخهٔ قبلی از اپیزود ۳ است و بعد از ساخت اپیزود ۶ عوض می‌شود.)*
 - **ES:** Hay cosas a las que nunca les faltó nada. Solo necesitaban ser vistas.
   Película generada con IA, con LUNA, la musa digital oficial de LUNACI.
 - **EN:** Some things were never missing anything. They only needed to be seen.
@@ -96,11 +98,11 @@ Mediterranean beauty house · Barcelona
 - **EN:** Barcelona in January. The light arrives late and stays soft.
 - **ES:** Barcelona en enero. La luz llega tarde y se queda suave.
 - **افشای AI (الزامی، LDO006 بخش ۵.۲):** EN «AI-generated image.» · ES «Imagen generada con IA.» به‌اضافهٔ برچسب AI اینستاگرام.
-- **استوری:** «Viernes, 20:00 · Episodio 4»
+- **استوری:** «Viernes, 20:00 · Episodio 7»
 
-### جمعه ۸ ژانویه · ۲۰:۰۰ · ریل · C · **اپیزود ۴ «El archivo»**
-کپشن و جزئیات: سند داستان، اپیزود ۴.
-✅ ویدیو تأیید نهایی شد (۱۶ دسامبر ۲۰۲۶): `Lunaci/ep4/LUNACI_Ep4_El_Archivo_FINAL.mp4`، ۵۳ ثانیه.
+### جمعه ۸ ژانویه · ۲۰:۰۰ · ریل · C · **اپیزود ۷ «La pizarra»**
+کپشن و جزئیات: سند داستان، اپیزود ۷.
+*(اپیزود ۴ «El archivo» به جمعه ۱۸ دسامبر منتقل شد؛ ویدیو تأییدشده: `Lunaci/ep4/LUNACI_Ep4_El_Archivo_FINAL.mp4`، ۵۳ ثانیه.)*
 
 ### یکشنبه ۱۰ ژانویه · استوری
 «¿Qué guardarías tú de tu propia historia? / What would you keep from your own story?»
@@ -116,7 +118,7 @@ Mediterranean beauty house · Barcelona
 - **ES:** Dos rasgos serenos de VAQAR™.
   Ninguno pide atención. Ambos permanecen.
 
-### چهارشنبه ۱۳ ژانویه · ریل کوتاه · D · از اپیزود ۴
+### چهارشنبه ۱۳ ژانویه · ریل کوتاه · D · از اپیزود ۷
 از باز شدن جعبه تا «Todo seguía aquí.»
 - **ES:** Todo seguía aquí. Solo había que abrirlo.
   Película generada con IA, con LUNA, la musa digital oficial de LUNACI.
@@ -127,9 +129,9 @@ Mediterranean beauty house · Barcelona
 **تصویر:** بافت Lip Velvet در بسته‌بندی، نه روی لب.
 - **EN:** Texture first. Colour second.
 - **ES:** Primero la textura. Después, el color.
-- **استوری:** «Viernes, 20:00 · Episodio 5»
+- **استوری:** «Viernes, 20:00 · Episodio 8»
 
-### جمعه ۱۵ ژانویه · ۲۰:۰۰ · ریل · C · **اپیزود ۵ «La visita»**
+### جمعه ۱۵ ژانویه · ۲۰:۰۰ · ریل · C · **اپیزود ۸** (داستان: تصمیم لازم، سند هفتگی)
 
 ### یکشنبه ۱۷ ژانویه · استوری
 «¿Alguna vez te dijeron que era tarde para empezar? / Has anyone ever told you it was too late to begin?»
@@ -145,7 +147,7 @@ Mediterranean beauty house · Barcelona
 - **ES:** No espera aprobación.
   Bajo presión, mantiene la calma.
 
-### چهارشنبه ۲۰ ژانویه · ریل کوتاه · D · از اپیزود ۵
+### چهارشنبه ۲۰ ژانویه · ریل کوتاه · D · از اپیزود ۸
 از سؤال فرر تا «Entonces empiezo hoy.»
 - **ES:** «Tu padre tardó veinte años.» «Entonces empiezo hoy.»
   Película generada con IA, con LUNA, la musa digital oficial de LUNACI.
@@ -156,9 +158,9 @@ Mediterranean beauty house · Barcelona
 **تصویر:** متن روی زمینهٔ #0B0B0B، تایپوگرافی رسمی، طلایی فقط برای VAQAR.
 - **EN:** Beauty may be seen. VAQAR is remembered.
 - **ES:** La belleza se ve. VAQAR permanece.
-- **استوری:** «Viernes, 20:00 · Episodio 6»
+- **استوری:** «Viernes, 20:00 · Episodio 9»
 
-### جمعه ۲۲ ژانویه · ۲۰:۰۰ · ریل · C · **اپیزود ۶ «El oficio»**
+### جمعه ۲۲ ژانویه · ۲۰:۰۰ · ریل · C · **اپیزود ۹** (داستان هنوز نوشته نشده)
 
 ### یکشنبه ۲۴ ژانویه · استوری
 «¿Qué eliges cuando nadie te mira? / What do you choose when no one is watching?»
@@ -174,7 +176,7 @@ Mediterranean beauty house · Barcelona
 - **ES:** Menos palabras, elegidas con intención.
   Calidad antes que apariencia.
 
-### چهارشنبه ۲۷ ژانویه · ریل کوتاه · D · از اپیزود ۶
+### چهارشنبه ۲۷ ژانویه · ریل کوتاه · D · از اپیزود ۹
 از دو جعبه تا «Tiene que permanecer.»
 - **ES:** Que se vea no basta. Tiene que permanecer.
   Película generada con IA, con LUNA, la musa digital oficial de LUNACI.
@@ -185,9 +187,9 @@ Mediterranean beauty house · Barcelona
 **اسلایدها:** یک تصویر برای هر دسته، بدون قیمت؛ اسلاید آخر VAQAR™. با اپیزود ۶ (صنعت‌گری) هم‌موضوع است و این برداشت را اصلاح می‌کند که LUNACI فقط برند چشم است.
 - **EN:** Lips. Eyes. Face. Nails. One philosophy.
 - **ES:** Labios. Ojos. Rostro. Uñas. Una sola filosofía.
-- **استوری:** «Viernes, 20:00 · Episodio 7»
+- **استوری:** «Viernes, 20:00 · Episodio 10»
 
-### جمعه ۲۹ ژانویه · ۲۰:۰۰ · ریل · C · **اپیزود ۷ «La pizarra»**
+### جمعه ۲۹ ژانویه · ۲۰:۰۰ · ریل · C · **اپیزود ۱۰** (داستان هنوز نوشته نشده)
 
 ### یکشنبه ۳۱ ژانویه · استوری
 «¿Cómo estás y por qué? / How are you, and why?»
@@ -198,7 +200,7 @@ Mediterranean beauty house · Barcelona
 
 ## پیش‌نیاز تولید
 
-- [ ] اپیزودهای ۴ و ۵ تا ۴ ژانویه آماده باشند؛ اپیزود ۶ تا ۱۱ ژانویه؛ اپیزود ۷ تا ۱۸ ژانویه
+- [ ] هر اپیزود تا چهارشنبهٔ پیش از پخش آماده باشد: اپیزود ۵ تا ۲۳ دسامبر، ۶ تا ۳۰ دسامبر، ۷ تا ۶ ژانویه، ۸ تا ۱۳ ژانویه، ۹ تا ۲۰ ژانویه، ۱۰ تا ۲۷ ژانویه
 - [x] کلمهٔ دفتر پدر در اپیزود ۴: «VAQAR» (تأیید ۱۶ دسامبر ۲۰۲۶)
 - [x] دو شخصیت جدید ساخته شد: فرر (اپیزود ۵) و ماریا (اپیزود ۶)، پوشهٔ Characters در OpenArt
 - [x] طراحی پست‌ها و استوری‌های ژانویه ساخته شد (۱۶ دسامبر ۲۰۲۶)، پوشهٔ `social/instagram/2027-01_assets/`:
@@ -206,7 +208,7 @@ Mediterranean beauty house · Barcelona
   - کارت نقل‌قول ۲۱ ژانویه
   - عکس بارسلونا ۷ ژانویه، دو گزینه (OpenArt: `3qK1aSvcYlKb32mdcBXJ`، `kaR5dGGirmIfFyQwg7oC`)
   - ۴ استوری «Viernes, 20:00» (۷، ۱۴، ۲۱، ۲۸ ژانویه) و ۴ استوری سؤال (۱۰، ۱۷، ۲۴، ۳۱ ژانویه)، ۱۰۸۰×۱۹۲۰؛ جای خالی وسط استوری‌های سؤال برای استیکر سؤال اینستاگرام است
-  - استوری‌های اپیزود ۵ تا ۷ فعلاً فقط متن‌اند؛ پس از ساخت هر اپیزود می‌توان یک فریم از آن را پشت متن گذاشت
+  - استوری‌های تیزر پنجشنبه (اپیزود ۵ تا ۱۰) فعلاً فقط متن‌اند؛ پس از ساخت هر اپیزود می‌توان یک فریم از آن را پشت متن گذاشت
   - فونت تیتر موقت: Archivo Expanded (جایگزین Trade Gothic Extended)؛ متن: Liberation Sans (هم‌اندازهٔ Helvetica)
 - [ ] پست ۱۴ ژانویه (بافت Lip Velvet) و ۲۸ ژانویه (لب، چشم، صورت، ناخن): **عکس واقعی محصول لازم است**؛ محصول با AI ساخته نمی‌شود
 - [ ] بازبینی بومی همهٔ کپشن‌ها و دیالوگ‌های اسپانیایی

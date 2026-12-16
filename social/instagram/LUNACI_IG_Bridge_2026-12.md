@@ -1,29 +1,29 @@
-# LUNACI · Instagram bridge plan · 17 Dec 2026 – 3 Jan 2027
+# LUNACI · Instagram plan · 17 Dec 2026 – 1 Jan 2027
 
 Purpose: close the silent gap between Ep3 (12 Dec) and Ep4 (8 Jan). Branding only, no sales.
 Assets: `social/instagram/2026-12_bridge/`. Videos are local only (gitignored): `Lunaci/bridge/`.
 Time zone: Europe/Madrid.
 
+**Changed 16 Dec (founder decision): one new episode every Friday, no gaps.** Ep4 moves from 8 Jan to 18 Dec. Full weekly schedule: `social/instagram/LUNACI_IG_Weekly_Episodes_S1.md`.
+
 | Date | Format | Asset | Status |
 |---|---|---|---|
-| Fri 18 Dec, 20:00 | Reel 21 s | `LUNACI_Recap_Ep1-3_2026-12-18_v2.mp4` | v2 for review |
+| Thu 17 Dec | Story 21 s (recap Ep1–3) | `LUNACI_Story_Recap_Ep1-3_2026-12-17.mp4` | Ready |
+| Fri 18 Dec, morning | Story 10 s (Ep4 teaser, "Hoy · 20:00") | `LUNACI_Story_Teaser_Ep4_2026-12-18.mp4` | Ready |
+| **Fri 18 Dec, 20:00** | **Reel · Episode 4 «El archivo»** | `Lunaci/ep4/LUNACI_Ep4_El_Archivo_FINAL.mp4` | Approved |
 | Sun 20 Dec | Story + question sticker | `LUNACI_2026-12-20_story_question.png` | Ready |
-| Mon 21 Dec | Single photo (AI) | `LUNACI_2026-12-21_photo_optionA.jpg` / `optionB.jpg` (Seedream 5.5, history 7Z9bwix6cdbXCEdq2NbM) | Choose A/B |
-| Thu 24 Dec | Post | `LUNACI_2026-12-24_holiday.png` | Ready |
+| Mon 21 Dec | Single photo (AI) | `LUNACI_2026-12-21_photo_optionA.jpg` / `optionB.jpg` | Choose A/B |
+| Wed 23 Dec | Short reel from Ep4 | — | To build |
+| Thu 24 Dec | Post + story teaser Ep5 | `LUNACI_2026-12-24_holiday.png`, `LUNACI_2026-12-24_story_teaser_ep5.png` | Ready |
+| **Fri 25 Dec, 20:00** | **Reel · Episode 5 «La visita»** | — | To produce, ready by 23 Dec |
 | Sun 27 Dec | Story + question sticker | `LUNACI_2026-12-27_story_question.png` | Ready |
-| Wed 30 Dec, 20:00 | Reel 10 s | `LUNACI_Teaser_Ep4_2026-12-30.mp4` | Ready |
-| Thu 31 Dec | Post | `LUNACI_2026-12-31_yearend.png` | Ready |
-| Fri 1 Jan | Story | `LUNACI_2027-01-01_story_newyear.png` | Ready |
-| Sat 2 + Sun 3 Jan | Story (countdown) | `LUNACI_2027-01-02_story_countdown.png` | Ready |
+| Wed 30 Dec | Short reel from Ep5 | — | To build |
+| Thu 31 Dec | Post + story teaser Ep6 | `LUNACI_2026-12-31_yearend.png`, `LUNACI_2026-12-31_story_teaser_ep6.png` | Ready |
+| Fri 1 Jan | Story (morning) + **Reel · Episode 6 «El oficio», 20:00** | `LUNACI_2027-01-01_story_newyear.png` | Story ready; Ep6 to produce, ready by 30 Dec |
+
+Videos are local only (gitignored): `Lunaci/bridge/`.
 
 ## Captions
-
-**18 Dec · Recap reel**
-ES: Tres episodios. Una ciudad. Una mujer que vuelve a lo que siempre fue suyo. Episodio 4, viernes 8 de enero, 20:00.
-EN: Three episodes. One city. A woman returning to what was always hers. Episode 4, Friday 8 January, 20:00.
-Película generada con IA, con LUNA, la musa digital oficial de LUNACI. · AI-generated film featuring LUNA, the official digital muse of LUNACI.
-#LUNACI #TheLunaciUniverse #Barcelona #VAQAR
-Native AI label: ON.
 
 **21 Dec · Barcelona night photo**
 ES: La noche más larga. La luz vuelve, sin prisa.
@@ -36,13 +36,6 @@ Native AI label: ON.
 ES: Bon Nadal. Felices fiestas. Que estos días sean tranquilos.
 EN: Merry Christmas. May these days be quiet.
 #LUNACI #Barcelona
-
-**30 Dec · Ep4 teaser reel**
-ES: Hay cosas que nunca se perdieron. Episodio 4 · El archivo. Viernes 8 de enero, 20:00.
-EN: Some things were never lost. Episode 4 · The archive. Friday 8 January, 20:00.
-Película generada con IA, con LUNA, la musa digital oficial de LUNACI. · AI-generated film featuring LUNA, the official digital muse of LUNACI.
-#LUNACI #TheLunaciUniverse #Barcelona
-Native AI label: ON.
 
 **31 Dec · Year-end post**
 ES: Lo que importa no se anuncia. Se recuerda. Gracias por estar aquí en 2026.
@@ -62,3 +55,8 @@ EN: What matters is not announced. It is remembered. Thank you for being here in
 - Ep2 Luna shot replaced with OpenArt clip d5777feb (black suit, cream satin top, black trousers).
 - New music: OpenArt text-to-music history xIHaf8MxfhGrCxjwyvts (80 credits), pizzicato strings + piano, ~108 BPM, major-key Spanish colour. Local copy `Lunaci/bridge/Recap_Music_v2.mp3`.
 - Reach baseline (Windsor, 16 Dec): Ep1 352 · Ep2a 348 · Ep2b 317 · Ep3 206 · repost 53. Estimate for the recap: 200–350 (no tool predicts views; hookscore only screens hook quality).
+
+## Recap v3 → story (16 Dec)
+- The 21 s recap is a **story** on 17 Dec, not the Friday reel. Friday reel is always a full episode. End card now reads «Viernes 18 de diciembre · 20:00».
+- The 10 s Ep4 teaser is a **story** on 18 Dec morning, end card «Hoy · 20:00». The Dec 30 teaser reel and the 2–3 Jan countdown story are cancelled.
+- Ep4 caption: see `Lunaci/LUNACI_Season1_Ep4-7_Story_Outline_2027-01.md`, episode 4.

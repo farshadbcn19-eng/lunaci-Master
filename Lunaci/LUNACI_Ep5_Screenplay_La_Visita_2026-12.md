@@ -47,7 +47,7 @@
 | 3 | 0:06–0:09 | نمای متوسط: فرر وارد می‌شود و به دیوارهای تازه و پارکت نگاه می‌کند | **FERRER:** «Trabajé con él veinte años.» | I worked with him for twenty years. |
 | 4 | 0:09–0:12 | لونا، نمای نزدیک، بلند می‌شود | **LUNA:** «Entonces sabe lo que guardó.» | Then you know what he kept. |
 | 5 | 0:12–0:16 | فرر، نمای نزدیک، کمی سخت‌گیر | **FERRER:** «Le dedicó años… y toda su experiencia.» (مکث کوتاه بعد از «años») | He gave it years… and all his experience. |
-| 6 | 0:16–0:19 | لونا، بدون مکث اضافه | **LUNA:** «Entonces empiezo hoy.» | Then I start today. |
+| 6 | 0:16–0:19 | لونا، بدون مکث اضافه | **LUNA:** «Y yo le dedicaré los míos.» | And I will give it mine. |
 | 7 | 0:19–0:23 | نمای دونفره از کنار: فرر یک قدم نزدیک‌تر می‌آید | **FERRER:** «¿Y por qué alguien te elegiría a ti?» | And why would anyone choose you? |
 | 8a | 0:23–0:27 | لونا، نمای نزدیک، نگاه مستقیم و آرام | **LUNA:** «Respeto a todas las marcas. Pero la diferencia nunca empieza con un color.» | I respect every brand. But the difference never starts with a colour. |
 | 8b | 0:27–0:29 | نمای درج: دست لونا روی میز، کنار دفتر سبز پدر (پیوند با اپ ۴) | **LUNA (ادامه):** «Empieza con un propósito.» | It starts with a purpose. |

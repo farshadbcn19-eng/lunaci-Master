@@ -90,3 +90,35 @@ AI-generated film featuring LUNA, the official digital muse of LUNACI.
 - یک قطعه موسیقی، حدود ۸۰ اعتبار.
 - **جمع: حدود ۵۵۰ تا ۷۰۰ اعتبار** (موجودی حدود ۱۳٬۰۰۰).
 - **ریسک اصلی:** دقت لب‌زدن و تلفظ اسپانیایی. هر جمله جدا ساخته و بررسی می‌شود. اگر تلفظ ضعیف بود، فقط همان کلیپ دوباره ساخته می‌شود.
+
+---
+
+## نسخهٔ ۱ (تدوین، ۱۹ دسامبر ۲۰۲۶)
+
+- **فایل:** `Lunaci/ep5/LUNACI_Ep5_La_Visita_v1.mp4` (محلی، gitignore). ۵۷.۲ ثانیه، 1080x1920، ۳۰ fps، AAC، ‎-14.8 LUFS، پیک ‎-1.3 dBFS.
+- **مدل:** Vivix W1 (image2video، 720p، دوربین ثابت). فریم‌ها: Seedream 5.5 در اتاق r2، لباس burgundy2.
+- **بررسی دیالوگ:** همهٔ ۱۵ جمله با Whisper (medium) در میکس نهایی درست خوانده شد. «Yo vine» در سه برداشت اول «Yo viene» تلفظ شد. برداشت چهارم (کلیپ `EpaKAD2HTxVH0Fhf9Uvs`، با املای «vi-ne» در پرامپت) درست بود.
+- **J-cut:** جملهٔ «Empieza con un propósito» روی نمای دفترچه (8b) از برداشت اول 8c آمده است.
+- **صدا:** موسیقی کوارتت زهی والس ۳/۴ (OpenArt text-to-music، `1HRA2QWba7nRfrwF83Dz`)، زیر دیالوگ آرام و از شات ۱۳ بازتر. زنگ گوشی عمومی (`IBhb0Lp8nSNLBUL89k7u`) از نیم ثانیه قبل از شات ۱۳.
+- **نماهای بی‌صدا:** صدای خود کلیپ‌های 8b، 9، 13، 13b و 13c حذف شد (Whisper در سکوت آن‌ها کلمات ساختگی مثل «Suscríbete» تشخیص داد).
+
+| # | شروع | کلیپ | زیرنویس انگلیسی |
+|---|---|---|---|
+| 1 | 0.0 | v01 + کارت قلاب (۰ تا ۳ ثانیه) | Another makeup brand? There are hundreds. |
+| 2 | 4.1 | v02 | I know. This one was my father’s. |
+| 3 | 7.9 | v03 | I worked with him for twenty years. |
+| 4 | 10.95 | v04 | Then you know what he kept. |
+| 5 | 13.2 | v05 | He gave it years… and all his experience. |
+| 6 | 17.9 | v06 | And I will give it mine. |
+| 7 | 19.9 | v07 (s07 برش‌خورده) | And why would anyone choose you? |
+| 8a | 22.2 | v08a (v2a) | I respect every brand. But the difference never starts with a colour. |
+| 8b | 27.05 | v08b + صدای 8c | It starts with a purpose. |
+| 8c | 29.55 | v08c_r4 | I came to create something that lasts. |
+| 9 | 32.95 | v09 (بی‌صدا) | — |
+| 10 | 35.15 | v10 (s10b) | I’ll help you too. |
+| 11 | 38.9 | v11 | Thank you, Mr Ferrer. |
+| 12 | 42.6 | v12 | Just like him. |
+| 13 | 46.7 | v13 + زنگ | — |
+| 13b | 48.2 | v13b | — |
+| 13c | 50.9 | v13c | — |
+| 14 | 53.7 | کارت پایانی | — |

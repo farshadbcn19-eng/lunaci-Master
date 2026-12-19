@@ -63,11 +63,11 @@
 ## کپشن (پیش‌نویس، قبل از انتشار با caption.py بررسی می‌شود)
 
 ```
-¿Alguna vez te dijeron que había demasiados como tú? Te leemos en comentarios.
+«Hay cientos», le dijo. ¿Qué le responderías tú? Te leemos en comentarios.
 
 Episodio 5 · La visita. Él trabajó veinte años con su padre. Ella no vino a convencerlo.
 
-Has anyone ever told you there were too many like you? Tell us in the comments.
+"There are hundreds," he told her. What would you answer him? Tell us in the comments.
 Episode 5 · The Visit. He worked twenty years with her father. She did not come to convince him.
 
 Película generada con IA, con LUNA, la musa digital oficial de LUNACI.

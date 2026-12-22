@@ -1,9 +1,9 @@
-# LUNACI · ریلز ویژهٔ کریسمس · «La llamada» (تماس)
+# LUNACI · فصل ۱ · اپیزود ۶ (ویژهٔ کریسمس) · «La llamada» (تماس)
 
 **انتشار:** جمعه ۲۵ دسامبر ۲۰۲۶، ساعت ۲۰:۰۰ (بارسلونا) · **آماده تا:** پنجشنبه ۲۴ دسامبر، عصر
 **وضعیت:** پیش‌نویس فیلم‌نامه، منتظر تأیید مدیر. هنوز اعتباری خرج نشده.
-**طول هدف:** حدود ۳۴ ثانیه · 9:16 · 1080×1920
-**جایگاه در سری:** ریلز ویژه است، نه اپیزود شمارهٔ ۶. داستان دربارهٔ خود لونا و زندگی شخصی اوست؛ نه برند، نه محصول، نه کار.
+**طول هدف:** حدود ۴۰ ثانیه · 9:16 · 1080×1920
+**جایگاه در سری:** اپیزود ۶ (تصمیم مدیر، ۲۲ دسامبر)، با حال‌وهوای کریسمس. داستان دربارهٔ خود لونا و زندگی شخصی اوست؛ نه برند، نه محصول، نه کار.
 
 ## ایده (مدیر، ۲۲ دسامبر)
 
@@ -13,14 +13,14 @@
 
 - **قلاب از پایان باز اپیزود ۵ می‌آید.** در کامنت‌های Ep5 مخاطب منتظر ادامه بود («vuelve pronto»). این ریلز جواب سؤال «چه کسی زنگ زد؟» را می‌دهد.
 - **فریم اول = چهرهٔ دوست در حال حرف زدن.** صدا از ثانیهٔ صفر. در Ep5، ۷۰٪ بیننده‌ها در ۳ ثانیهٔ اول رد کردند. هدف این ریلز: زیر ۵۰٪.
-- **همهٔ جمله‌ها کوتاه‌اند (حداکثر ۷ کلمه)** تا تلفظ اسپانیایی در Vivix درست دربیاید (درس اپیزود ۵).
+- **همهٔ جمله‌ها کوتاه‌اند (حداکثر ۸ کلمه)** تا تلفظ اسپانیایی در Vivix درست دربیاید (درس اپیزود ۵).
 - **شادی از راه خنده، نور و بافت** نشان داده می‌شود، نه با کلمه‌های پر سروصدا. لونا همان لونای آرام و صاف‌ایستاده است، فقط این بار با لبخند واقعی.
 
 ## شخصیت‌ها و قفل‌های تولید
 
 - **لونا:** شخصیت ذخیره‌شدهٔ OpenArt `character:h_iNtuEHEZ5fNHrtqjAm`، همیشه اولین مرجع. ویژگی‌های ثابت چهره همان قانون اپیزود ۵.
   - **لباس این ریلز (پیشنهاد):** یقه‌اسکی بافت کشمیر عاجی، شلوار پارچه‌ای کمربلند سبز تیره، چکمهٔ نیم‌ساق چرم قهوه‌ای، پالتوی پشمی شتری روی صندلی، گوشوارهٔ طلایی کوچک. **هرگز دامن.**
-- **دوست قدیمی (شخصیت جدید):** نام پیشنهادی **Clara**، ۳۱ ساله، دوست دوران مدرسهٔ لونا در بارسلونا.
+- **دوست قدیمی (شخصیت جدید، تأیید مدیر):** **Clara**، دختری هم‌سن لونا (۳۱ ساله)، دوست دوران مدرسهٔ او در بارسلونا.
   - چهره عمداً با لونا فرق دارد تا مدل دو لونا نسازد: موی کوتاه مشکیِ تا چانه (باب)، چشم قهوه‌ای گرم، کک‌ومک ملایم، خندهٔ باز.
   - لباس: پلیور پشمی قرمز گرم، شال‌گردن چهارخانه. (قرمز فقط برای Clara، تا دو شخصیت در قاب از هم جدا باشند.)
   - قبل از هر فریم، یک برگهٔ مرجع سه‌نما برای Clara ساخته می‌شود و در OpenArt به‌عنوان شخصیت ذخیره می‌شود.
@@ -35,21 +35,25 @@
 - **خط کوچک انگلیسی:** «Remember the call Luna answered? This is who it was.»
 - امتیاز hookscore قبل از ساخت گرفته می‌شود.
 
-## فیلم‌نامه
+## فیلم‌نامه (نسخهٔ ۲، دیالوگ مدیر، ۲۲ دسامبر)
+
+دیالوگ اصلی را مدیر به فارسی نوشت؛ ترجمهٔ اسپانیایی کوتاه نگه داشته شد تا تلفظ در Vivix درست دربیاید. نوبت‌های ۹ تا ۱۱ برای نشان دادن رابطهٔ دوستی از دوران مدرسه اضافه شد.
 
 | # | زمان | نما | دیالوگ (ES) | زیرنویس (EN) |
 |---|---|---|---|---|
-| 1 | 0:00–0:03 | **Clara، نمای نزدیک**، دم در کافه، شال‌گردن، چراغ‌های محو پشت سر. از فریم اول حرف می‌زند + کارت قلاب | **CLARA:** «¿Tres semanas aquí y no me avisas?» | Three weeks here and you don't tell me? |
-| 2 | 0:03–0:06 | **لونا، نمای نزدیک**، پشت میز، سر بلند می‌کند و می‌خندد | **LUNA:** «Por eso contesté a la primera.» | That's why I answered on the first ring. |
-| 3 | 0:06–0:09 | نمای دونفره: لونا صاف بلند می‌شود، در آغوش گرفتن کوتاه، خنده | (فقط موسیقی و خنده) | — |
-| 4 | 0:09–0:12 | Clara نشسته، فنجان شکلات در دست | **CLARA:** «¿Te acuerdas de nuestra última Navidad?» | Remember our last Christmas? |
-| 5 | 0:12–0:15 | لونا، نمای نزدیک، لبخند شیطنت‌آمیز | **LUNA:** «Tú quemaste los churros.» | You burned the churros. |
-| 6 | 0:15–0:18 | Clara می‌خندد و دستش را بالا می‌برد | **CLARA:** «Se quemaron solos.» | They burned themselves. |
-| 7 | 0:18–0:21 | Clara آرام‌تر، به لونا نگاه می‌کند | **CLARA:** «Estás igual que siempre.» | You're just the same. |
-| 8 | 0:21–0:24 | لونا، نمای نزدیک، لبخند آرام | **LUNA:** «No. Ahora estoy aquí.» | No. Now I'm here. |
-| 9 | 0:24–0:28 | نمای دونفره از کنار: فنجان‌ها بالا می‌روند و به هم می‌خورند | **CLARA:** «Por tu vuelta.» · **LUNA:** «Por lo que permanece.» | To your return. · To what remains. |
-| 10 | 0:28–0:31 | نمای باز از بیرون پنجره: دو دوست می‌خندند، چراغ‌های کریسمس خیابان در قاب | **CLARA و LUNA:** «Feliz Navidad.» | Merry Christmas. |
-| 11 | 0:31–0:34 | کارت پایانی: «Feliz Navidad» · لوگوی LUNACI · «Película generada con IA · AI-generated film». **بدون تاریخ اپیزود ۶.** | — | — |
+| 1 | 0:00–0:03.5 | **Clara، نمای نزدیک**، کنار میز، شال‌گردن، چراغ‌های محو پشت سر. از فریم اول حرف می‌زند + کارت قلاب | **CLARA:** «¿Cómo estás? Qué alegría saber que volviste.» | How are you? I'm so glad you're back. |
+| 2 | 0:03.5–0:07 | **لونا، نمای نزدیک**، بلند می‌شود، لبخند باز | **LUNA:** «Estoy bien. Me alegró mucho tu llamada.» | I'm well. I was so happy you called. |
+| 3 | 0:07–0:09 | نمای دونفره: در آغوش گرفتن کوتاه، خنده | (فقط موسیقی و خنده) | — |
+| 4 | 0:09–0:12 | Clara می‌نشیند، فنجان شکلات در دست، کنجکاو | **CLARA:** «Cuéntamelo todo. ¿Qué hay de nuevo?» | Tell me everything. What's new? |
+| 5 | 0:12–0:15.5 | لونا، نمای نزدیک، آرام و مطمئن | **LUNA:** «Volví para poner en marcha LUNACI otra vez.» | I came back to start LUNACI again. |
+| 6 | 0:15.5–0:18 | لونا، کمی نزدیک‌تر | **LUNA:** «Quiero que sea algo diferente.» | I want it to be something different. |
+| 7 | 0:18–0:21.5 | Clara، ذوق‌زده | **CLARA:** «¡Qué bien! ¿Hasta cuándo te quedas en Barcelona?» | That's great! How long are you staying in Barcelona? |
+| 8 | 0:21.5–0:24 | لونا می‌خندد، سرش را کمی عقب می‌برد | **LUNA (riendo):** «¡Pero si acabo de llegar!» | But I just got here! |
+| 9 | 0:24–0:27 | Clara می‌خندد و سر تکان می‌دهد | **CLARA:** «Como en el colegio. Siempre con prisa.» | Just like at school. Always in a hurry. |
+| 10 | 0:27–0:30 | لونا، لبخند شیطنت‌آمیز | **LUNA:** «Y tú sigues quemando los churros.» | And you still burn the churros. |
+| 11 | 0:30–0:33.5 | نمای دونفره از کنار: فنجان‌ها بالا می‌روند و به هم می‌خورند | **CLARA:** «Por tu vuelta.» · **LUNA:** «Por nosotras.» | To your return. · To us. |
+| 12 | 0:33.5–0:37 | نمای باز از بیرون پنجره: دو دوست می‌خندند، چراغ‌های کریسمس خیابان در قاب | **CLARA و LUNA:** «Feliz Navidad.» | Merry Christmas. |
+| 13 | 0:37–0:40 | کارت پایانی: «Feliz Navidad» · لوگوی LUNACI · «Película generada con IA · AI-generated film». **بدون تاریخ اپیزود بعد.** | — | — |
 
 ## کپشن (پیش‌نویس، قبل از انتشار با caption.py بررسی می‌شود)
 
@@ -58,10 +62,10 @@
 ```
 La llamada era de ella. Etiqueta a la amiga con la que compartirías esta mesa.
 
-Clara supo que Luna había vuelto a Barcelona. Algunas amistades no necesitan ponerse al día.
+Episodio 6 · La llamada. Clara supo que Luna había vuelto a Barcelona. Algunas amistades no necesitan ponerse al día.
 
 The call was from her. Tag the friend you would share this table with.
-Clara found out Luna was back in Barcelona. Some friendships never need catching up.
+Episode 6 · The Call. Clara found out Luna was back in Barcelona. Some friendships never need catching up.
 
 Feliz Navidad. Merry Christmas.
 
@@ -77,8 +81,8 @@ AI-generated film featuring LUNA, the official digital muse of LUNACI.
 
 - برگهٔ مرجع Clara: ۳ تصویر، حدود ۴۰ اعتبار.
 - مرجع کافه و لباس لونا: ۲ تصویر، حدود ۲۵ اعتبار.
-- ۱۰ فریم شروع با Seedream 5.5: حدود ۱۳۰ اعتبار.
-- ۱۰ کلیپ ۳ تا ۴ ثانیه‌ای با صدا (هر ثانیه ۵ اعتبار): حدود ۱۸۰ اعتبار.
+- ۱۲ فریم شروع با Seedream 5.5: حدود ۱۳۰ اعتبار.
+- ۱۲ کلیپ ۳ تا ۴ ثانیه‌ای با صدا (هر ثانیه ۵ اعتبار): حدود ۱۸۰ اعتبار.
 - موسیقی: حدود ۸۰ اعتبار.
 - ذخیره برای ساخت دوباره: حدود ۱۰۰ اعتبار.
 - **جمع: حدود ۴۵۰ تا ۵۵۰ اعتبار.**

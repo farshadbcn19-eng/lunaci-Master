@@ -8,6 +8,8 @@ Time zone: Europe/Madrid.
 
 **Changed 19 Dec (founder decision):** Ep5 moves from Fri 25 to **Mon 21 Dec, 20:00** because of Christmas and the January holidays. More Reels follow before the next episode, so no Ep6 date is announced yet. Full weekly schedule: `social/instagram/LUNACI_IG_Weekly_Episodes_S1.md`.
 
+**Changed 23 Dec (founder decision):** from Sat 26 Dec this table is replaced by `LUNACI_IG_Plan_v3_2026-12-26_to_2027-01-31.md`. Ep6 «La llamada» published 25 Dec; Ep7 «El oficio» 1 Jan. The 30 Dec short reel becomes a 2-slide carousel.
+
 | Date | Format | Asset | Status |
 |---|---|---|---|
 | Thu 17 Dec | Story 21 s (recap Ep1–3) | `LUNACI_Story_Recap_Ep1-3_2026-12-17.mp4` | Ready |

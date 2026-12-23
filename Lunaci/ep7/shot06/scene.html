@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><style>
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#0B0B0B}
+#bg{position:absolute;inset:0;
+ background:radial-gradient(ellipse 900px 1300px at 15% 35%, rgba(255,236,210,.20), transparent 70%),
+            linear-gradient(180deg,#191512 0%,#0e0c0b 60%,#0B0B0B 100%)}
+#stage{position:absolute;inset:0;perspective:1500px;perspective-origin:540px 760px}
+#box{position:absolute;left:540px;top:620px;transform-style:preserve-3d}
+.f{position:absolute;backface-visibility:hidden;background:#1b1918;overflow:hidden}
+.f .tone{position:absolute;inset:0}
+.f .gloss{position:absolute;inset:0;-webkit-mask-size:100% 100%;mask-size:100% 100%}
+#top{position:absolute;background:#1d1b1a}
+</style></head><body>
+<div id="bg"></div>
+<div id="stage"><div id="box"></div></div>
+<script src="masks.js"></script>
+<script>
+const S=1.55, W=859*S, D=283*S, H=882*S;
+const box=document.getElementById('box');
+// flat print order: back | side1 | front | side2  -> around the box: front, side2(right), back, side1(left)
+const faces=[
+ {k:'front', w:W, rot:0,   z:D/2},
+ {k:'side2', w:D, rot:90,  z:W/2},
+ {k:'back',  w:W, rot:180, z:D/2},
+ {k:'side1', w:D, rot:270, z:W/2},
+];
+for(const f of faces){
+ const el=document.createElement('div'); el.className='f';
+ el.style.width=f.w+'px'; el.style.height=H+'px';
+ el.style.left=(-f.w/2)+'px'; el.style.top='0px';
+ el.style.transform=`rotateY(${f.rot}deg) translateZ(${f.z}px)`;
+ el.innerHTML=`<div class="gloss"></div><div class="tone"></div>`;
+ const g=el.querySelector('.gloss');
+ g.style.webkitMaskImage=g.style.maskImage=`url(${MASKS[f.k]})`;
+ box.appendChild(el); f.el=el; f.g=g; f.t=el.querySelector('.tone');
+}
+const lid=document.createElement("div");
+lid.id="top"; lid.style.width=W+'px'; lid.style.height=D+'px';
+lid.style.left=(-W/2)+'px'; lid.style.top=(-D/2)+'px';
+lid.style.transform=`rotateX(90deg)`; box.appendChild(lid);
+
+const ease=t=>t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2;
+window.setT=function(t){ // t in 0..1
+ const a=-(20+250*ease(t)); // degrees: front -> right side -> back -> left side
+ box.style.transform=`rotateX(-14deg) rotateY(${a}deg)`;
+ const L=-35; // window light direction (deg, from left)
+ for(const f of faces){
+  const n=f.rot+a;                       // face normal angle relative to camera
+  const view=Math.cos(n*Math.PI/180);    // how much it faces us
+  const lit=Math.max(0,Math.cos((n-L)*Math.PI/180));
+  f.t.style.background=`rgba(0,0,0,${(0.55-0.45*lit).toFixed(3)})`;
+  // moving specular band across the gloss letters; position follows rotation
+  const p=50+((n-L)/90)*120;
+  const s=(0.06+0.26*Math.pow(lit,3)).toFixed(3);
+  f.g.style.background=`linear-gradient(100deg, #0d0c0c 0%, #0d0c0c ${p-28}%, rgba(255,246,232,${s}) ${p}%, #0d0c0c ${p+28}%, #0d0c0c 100%)`;
+  f.el.style.visibility = view>-0.05?'visible':'hidden';
+ }
+ const lt=Math.max(0,Math.cos((-90-L)*Math.PI/180));
+ lid.style.background=`rgb(${30+20*lt},${28+18*lt},${27+16*lt})`;
+};
+setT(0);
+</script></body></html>

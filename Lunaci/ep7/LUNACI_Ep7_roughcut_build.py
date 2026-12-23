@@ -1,6 +1,6 @@
-# Ep7 cut v4: 1080x1920, crops, brand-font overlays, speech-timed subs, continuous room tone
+# Ep7 cut v5: 1080x1920, crops, brand-font overlays, speech-timed subs, continuous room tone
 import subprocess, sys
-O="cut4"; subprocess.run(["mkdir","-p",O])
+O="cut5"; subprocess.run(["mkdir","-p",O])
 FIT="scale=1080:1920:force_original_aspect_ratio=increase:flags=lanczos,crop=1080:1920,setsar=1"
 LUNA="crop=560:996:0:16,scale=1080:1920:flags=lanczos,unsharp=5:5:0.4,setsar=1"     # removes the stray navy shoulder
 MARIA="crop=450:800:255:60,scale=1080:1920:flags=lanczos,unsharp=5:5:0.5,setsar=1"
@@ -54,5 +54,5 @@ DUR=float(subprocess.run(["ffprobe","-v","error","-show_entries","format=duratio
 subprocess.run(["ffmpeg","-v","error","-y","-i",f"{O}/all.mov","-f","lavfi","-i","anoisesrc=c=brown:r=48000:a=0.5","-i","music.wav",
  "-filter_complex","[0:a]loudnorm=I=-16:TP=-2,asplit=2[d][sc];[1:a]highpass=f=70,lowpass=f=700,volume=-21dB,aformat=channel_layouts=stereo[b];"
  "[2:a]aresample=48000,aformat=channel_layouts=stereo,volume=-9dB[m0];[m0][sc]sidechaincompress=threshold=0.03:ratio=5:attack=30:release=450[m];"
- f"[d][b][m]amix=inputs=3:duration=first:normalize=0,afade=t=out:st={DUR-1.2:.2f}:d=1.2,loudnorm=I=-14:TP=-1.5:LRA=11,alimiter=limit=0.89[a]",
- "-map","0:v","-map","[a]","-c:v","libx264","-crf","19","-preset","slow","-pix_fmt","yuv420p","-c:a","aac","-b:a","192k","-movflags","+faststart","LUNACI_Ep7_El_Oficio_v4.mp4"],check=True)
+ f"[d][b][m]amix=inputs=3:duration=first:normalize=0,afade=t=out:st={DUR-1.2:.2f}:d=1.2,loudnorm=I=-12.5:TP=-1:LRA=11,alimiter=limit=0.75:attack=3:release=60:level=disabled[a]",
+ "-map","0:v","-map","[a]","-c:v","libx264","-crf","19","-preset","slow","-pix_fmt","yuv420p","-c:a","aac","-b:a","192k","-movflags","+faststart","LUNACI_Ep7_El_Oficio_v5.mp4"],check=True)

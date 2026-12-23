@@ -51,9 +51,9 @@ window.setT=function(t){ // t in 0..1
   const lit=Math.max(0,Math.cos((n-L)*Math.PI/180));
   f.t.style.background=`rgba(0,0,0,${(0.40-0.28*lit).toFixed(3)})`;
   // moving specular band across the gloss letters; position follows rotation
-  const p=50+((n-L)/90)*120;
-  const s=(0.12+0.50*Math.pow(lit,3)).toFixed(3);
-  f.g.style.background=`linear-gradient(100deg, #0b0a0a 0%, #0b0a0a ${p-28}%, rgba(255,246,232,${s}) ${p}%, #0b0a0a ${p+28}%, #0b0a0a 100%)`;
+  const p=50+(n/90)*110; // band crosses each face as it turns toward camera, so every letter gets its glint
+  const s=(0.34+0.30*Math.pow(lit,2)).toFixed(3); // floor so letters on faces turned away from the window still catch a glint
+  f.g.style.background=`linear-gradient(100deg, #0b0a0a 0%, #0b0a0a ${p-30}%, rgba(255,246,232,${s}) ${p}%, #0b0a0a ${p+30}%, #0b0a0a ${p+25}%, rgba(255,246,232,${s}) ${p+55}%, #0b0a0a ${p+85}%, #0b0a0a 100%)`; // two glints so side letters (U, C) are not missed
   f.el.style.visibility = view>-0.05?'visible':'hidden';
  }
  const lt=Math.max(0,Math.cos((-90-L)*Math.PI/180));

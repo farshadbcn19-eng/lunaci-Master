@@ -62,3 +62,25 @@ OpenArt · پروژه‌ی Lunaci · پوشه‌ی «Ep7 El oficio» · مدل S
 
 **هزینه‌ی نسخه‌ی ۲:** موجودی از ۸۱۵۰ به ۷۸۰۲ کردیت رسید، یعنی ۳۴۸ کردیت.
 **جمع فریم‌های اپیزود ۷:** ۶۷۲ کردیت.
+
+---
+
+## کلیپ‌ها: Vivix W1، از فریم شروع، ۵ ثانیه، 720p، عمودی ۹:۱۶ (۲۳ دسامبر)
+
+قیمت هر کلیپ ۲۵ کردیت است. این قیمت بعد از ساخت کلیپ اول با کسر موجودی تأیید شد.
+
+دیالوگ‌ها با Whisper (مدل medium، زبان اسپانیایی) بررسی شدند:
+
+| نما | شناسه (resource) | گفتار تشخیص‌داده‌شده |
+|---|---|---|
+| ۱ | `wFoE9I5CuELYoslbYA8Q` | «El nombre no cabe en una cara.» ✅ |
+| ۲ | `L3Wi9RF7selMj6FjPeDm` | «Con este símbolo basta un vistazo.» ✅ |
+| ۴ | `9YagqA532axiDQ9OQ8Gb` | «¿Y se recuerda?» ✅ |
+| ۵ | `2aTQJyVgTa7waiiIduZY` | بی‌کلام ✅ (Whisper روی سکوت جمله‌ای ساختگی برگرداند) |
+| ۷ | `UrCxDh3ZWWkeNR3VZarR` | «Hay que girarla para leerlo.» ✅ |
+| ۸ | `DxPS1pz5GKuEGSSda4mo` | «Quien la gira, la recuerda.» ✅ |
+| ۹ | `mNvGhK5jmHr3tIqbgMPh` | بی‌کلام ✅. لونا LB را به ماریا پس می‌دهد |
+| ۱۰ | `RUWKiPDwenWVsP7XevFr` | «En la tienda, la otra se verá primero.» ✅ |
+| ۱۱ | `KjHB5Hq7foGCOqEhrUqm` | «Lo sé.» ✅ |
+| ۱۲ | `bEDS7VUMA7Zex9spvAuT` | «No puedo empezar sin saber qué va dentro.» ✅ |
+| ۱۳ | (در حال ساخت) | بی‌کلام |

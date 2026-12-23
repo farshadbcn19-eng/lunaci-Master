@@ -83,4 +83,7 @@ OpenArt · پروژه‌ی Lunaci · پوشه‌ی «Ep7 El oficio» · مدل S
 | ۱۰ | `RUWKiPDwenWVsP7XevFr` | «En la tienda, la otra se verá primero.» ✅ |
 | ۱۱ | `KjHB5Hq7foGCOqEhrUqm` | «Lo sé.» ✅ |
 | ۱۲ | `bEDS7VUMA7Zex9spvAuT` | «No puedo empezar sin saber qué va dentro.» ✅ |
-| ۱۳ | (در حال ساخت) | بی‌کلام |
+| ۱۳ | `8s3iP8RRvRP4Ga0ev7kj` | بی‌کلام ✅. دست حدود ثانیه‌ی ۲٫۳ وارد قاب می‌شود. در تدوین بازه‌ی ۰٫۸ تا ۳٫۲ ثانیه برداشته می‌شود تا پیش از تماس کات شود |
+
+**هزینه‌ی کلیپ‌ها:** ۱۱ کلیپ × ۲۵ = ۲۷۵ کردیت. هیچ کلیپی دوباره ساخته نشد.
+**جمع خرج‌شده‌ی اپیزود ۷ تا اینجا:** ۹۴۷ کردیت (فریم‌ها ۶۷۲ + کلیپ‌ها ۲۷۵).

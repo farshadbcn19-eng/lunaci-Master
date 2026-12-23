@@ -6,7 +6,7 @@ The API cannot add stickers (countdown, question box, link), so the frames work 
 
 | # | Time (Madrid) | File | Note |
 |---|---|---|---|
-| 1 | Thu 24 · 13:00 | `..._2_middle.png` | Hook «¿Ni una llamada?» (updated 23 Dec to match the v3 Reel hook) |
+| 1 | Thu 24 · 13:00 | `..._2_middle.png` | Hook «¿Ni una llamada?» (updated 23 Dec to match the Reel hook; unchanged in v4) |
 | 2 | Thu 24 · 19:00 | `..._0_teaser.png` | «Mañana · 20:00» |
 | 3 | Fri 25 · 12:00 | `..._1_open.png` | «Hoy · 20:00» |
 | 4 | Fri 25 · 16:00 | `..._3_middle.png` | «Amigas desde el colegio» |
@@ -14,4 +14,4 @@ The API cannot add stickers (countdown, question box, link), so the frames work 
 | 6 | Fri 25 · 20:10 | `..._5_close.png` | Posted only after the Reel is confirmed live; rechecked every 20 min until 22:00 |
 | 7 | Sat 26 · 13:00 | `LUNACI_2026-12-26_story_ep6_6_saturday.png` | «¿No lo viste anoche?» — posted only if the Reel is live; Claude also reports first-day Reel stats |
 
-The founder publishes the Reel (`Lunaci/ep6/LUNACI_Ep6_La_Llamada_v3.mp4`) on Fri 25 Dec at 20:00. Claude publishes all seven stories.
+The founder publishes the Reel (`Lunaci/ep6/LUNACI_Ep6_La_Llamada_v4.mp4` (final; v1–v3 are superseded, v3 has the wrong black outfit in the last shot)) on Fri 25 Dec at 20:00. Claude publishes all seven stories.

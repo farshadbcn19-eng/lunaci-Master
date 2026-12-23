@@ -1,6 +1,6 @@
 # Ep6 «La llamada» · بازبینی تیم (۲۳ دسامبر ۲۰۲۶)
 
-*بازبینی بر اساس `social/instagram/LUNACI_IG_Teamwork.md`. نسخهٔ نهایی ریل: `LUNACI_Ep6_La_Llamada_v3.mp4` (۵۸.۸ ثانیه).*
+*بازبینی بر اساس `social/instagram/LUNACI_IG_Teamwork.md`. نسخهٔ نهایی ریل: `LUNACI_Ep6_La_Llamada_v4.mp4` (۵۱ ثانیه). نسخهٔ ۳ کنار گذاشته شد (لباس مشکی لونا در نمای آخر).*
 
 | نقش | بررسی | نتیجه |
 |---|---|---|

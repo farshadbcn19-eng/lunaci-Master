@@ -19,8 +19,8 @@ CLIP = dict(
     floor='ep3_Uf5TDe5ZL6FYaUbM4Ej2', maria='ep7_L3Wi9RF7selMj6FjPeDm', recuerda='ep7_9YagqA532axiDQ9OQ8Gb')
 
 # shot = (clip, in, duration, subtitle ES, subtitle EN, audio in seconds or (other clip, in) or None for the clip's own)
-CRY = ('cry', 2.35, 2.35, '¡Luna!', '', None)
-HUG = ('hug', .3, 1.9, '', '', None)
+CRY = ('cry', 3.35, 1.4, '¡Luna!', '', None)
+HUG = ('hug', .3, 2.35, '', '', None)
 KEY = ('key', 2.3, 1.1, '', '', None)
 OFFICE = ('office', 1, 1.15, '', '', None)
 WALK = ('walk', 1, 1.15, '', '', None)
@@ -32,15 +32,14 @@ PAPA = ('papa', .5, 1.85, 'Papá tenía razón.', 'Dad was right.', None)
 BOX = ('box', 4.6, 1.3, 'Todo seguía aquí.', 'It was all still here.', ('papa', 3.35))
 FERRER = ('ferrer', 2.35, 2.1, '¿Y por qué alguien|te elegiría a ti?', 'And why would anyone choose you?', None)
 PERM = ('perm', 2.6, 2.1, 'Yo vine a crear algo|que permanezca.', 'I came to create something that lasts.', None)
-SCHOOL = ('school', .55, 3.4, 'Como en el colegio.|Siempre con prisa.', 'Just like at school. Always in a hurry.', None)
 
 REELS = {  # hook text, hook top px, hook seconds, shots
     'trial_A': ('Volviste a Barcelona|y no me avisaste.', 250, 3.4,
                 [CRY, HUG, KEY, OFFICE, QUIERO, WALK, FLOOR, PAPA, BOX, FERRER, PERM]),
     'trial_B': ('¿Empezarías|desde cero?', 960, 3.0,
                 [('quiero', .95, 2.25, *QUIERO[3:]), ABAJO, KEY, OFFICE, WALK, FLOOR, BOX, FERRER, PERM, CRY, HUG]),
-    'trial_C': ('Todo se vino abajo.|¿Volverías a empezar?', 960, 3.2,
-                [('abajo', 4.35, 2.05, *ABAJO[3:]), OFFICE, QUIERO, WORKS, FLOOR, PAPA, BOX, FERRER, PERM, CRY, SCHOOL]),
+    'trial_C': ('¿Volverías a empezar?', 1000, 2.05,
+                [('abajo', 4.35, 2.05, *ABAJO[3:]), FERRER, PERM, OFFICE, QUIERO, WORKS, FLOOR, PAPA, BOX, CRY, HUG]),
 }
 CARD, HIT = 2.8, 22.0  # end-card seconds; the trailer cue's final hit, aligned with the card
 
@@ -52,7 +51,7 @@ SLIDES = {
     'desdecero_1': ('quiero', .72, 3.05, 0, 'Se lo dijo a su padre.', C+'top:80px', 'Quiero empezar|desde cero.', 'I want to start from scratch.', C, 0, 'ep4', 0),
     'desdecero_2': ('tuya', 7.52, 4.4, 60, 'Él contestó esto.', C+'top:80px', 'Si quieres empezar desde cero,|esa decisión es tuya.', 'If you want to start from scratch, the decision is yours.', C, 1, 'ep4', 0),
     'manana_1': ('maria', .45, 3.6, 300, 'Solo una|se queda.', 'left:70px;width:520px;top:90px', 'Con este símbolo,|basta un vistazo.', 'With this symbol, one glance is enough.', 'left:330px;width:700px;text-align:center;', 0, 'ep7', 0),
-    'manana_2': ('recuerda', 1.3, 3.2, 120, 'Mañana|20:00|Episodio 7', 'left:560px;width:490px;top:90px;text-align:right', '¿Y se recuerda?', 'And is it remembered?', 'left:50px;width:620px;text-align:center;', 1, 'ep7', 0),
+    'manana_2': ('recuerda', 1.3, 3.2, 120, 'Mañana|20:00|Episodio 7', 'left:500px;width:480px;top:170px;text-align:right', '¿Y se recuerda?', 'And is it remembered?', 'left:50px;width:620px;text-align:center;', 1, 'ep7', 0),
 }
 
 CSS = f"""@font-face{{font-family:TG;src:url('file://{REPO}/TradeGothicLTStd-Extended.otf')}}
@@ -78,8 +77,8 @@ await p.screenshot({path:d+'/'+n+'.png',omitBackground:true});}await b.close();}
 
 # story = clip, frame time, title, line ES, line EN; the still is cropped above the boxes
 STORIES = {
-    'story_2026-12-31_1900': ('recuerda', 1.0, 'MAÑANA · 20:00', 'Episodio 7 · El oficio', 'Episode 7 · The Craft · tomorrow 8 pm'),
-    'story_2027-01-01_1830': ('maria', 3.3, 'HOY · 20:00', 'Episodio 7 · El oficio', 'Episode 7 · The Craft · tonight 8 pm'),
+    'story_2026-12-31_1900': ('recuerda', 1.0, 'MAÑANA · 20:00', 'Episodio 7 · El oficio', 'Episode 7 · The Craft · tomorrow 8 pm Madrid'),
+    'story_2027-01-01_1830': ('maria', 3.3, 'HOY · 20:00', 'Episodio 7 · El oficio', 'Episode 7 · The Craft · tonight 8 pm Madrid'),
     'story_2027-01-01_2010': ('recuerda', 4.4, 'EPISODIO 7', 'El oficio · Ya está en el perfil.', 'The Craft · Now on our profile.'),
 }
 

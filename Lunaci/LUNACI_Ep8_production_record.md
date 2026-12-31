@@ -1,6 +1,6 @@
 # Ep8 «La pizarra» · production record
 
-Cut v1, 31 Dec 2026. **Not published. Waiting for the founder's approval of the cut.** Planned slot: Fri 8 Jan 2027, 20:00 Madrid.
+Cut v2, 31 Dec 2026. **Not published. Waiting for the founder's approval of the cut.** Planned slot: Fri 8 Jan 2027, 20:00 Madrid.
 Screenplay: `LUNACI_Ep8_La_Pizarra_Screenplay_v4_2026-12-31.md`. Edit: `ep8_build.py`. The video itself is not in this public repo.
 
 ## Sources (OpenArt, project Lunaci, folder «Ep8 La pizarra»)
@@ -8,7 +8,7 @@ Screenplay: `LUNACI_Ep8_La_Pizarra_Screenplay_v4_2026-12-31.md`. Edit: `ep8_buil
 | Shot | History id | Used |
 | --- | --- | --- |
 | 1 | iuRoGd73Vbm58gY8wDtj | yes |
-| 2 | JMkLa1hVpVq2U0WEn2Iq | yes, take 2 (take 1 zMEWd0Pgdf1u3mBAWsmE smiled too broadly) |
+| 2 | rJYb710c0T1EGpTjMhcc | yes, take 3: founder changed the line to «Papá, no me avisaste.» (takes 1 zMEWd0Pgdf1u3mBAWsmE and 2 JMkLa1hVpVq2U0WEn2Iq have the old line) |
 | 3 | aAOAHQ9qF22tId4p6TTk | yes |
 | 4 | OlUBzVCgt26fldt8DiCG | yes |
 | 5 and 6 | JHI26AWwhr9tG00gOoGO | yes; the voice runs on over the board (frame sWwCDNwStl68M53vTGpE) |
@@ -25,16 +25,15 @@ Screenplay: `LUNACI_Ep8_La_Pizarra_Screenplay_v4_2026-12-31.md`. Edit: `ep8_buil
 
 ## Differences from screenplay v4
 
-- 38.4 s instead of 43 s: pauses inside shots 2, 3, 8 and 9 were cut out, each behind a change of framing.
-- Shot 2: Luna's pitch lowered about 2 semitones in the edit to sit closer to her other lines.
+- 38.1 s instead of 43 s: pauses inside shots 3, 8 and 9 were cut out, each behind a change of framing.
 - The question on the board is drawn in the edit, in shots 6 and 13.
 
 ## Checks
 
-- 1080x1920, 24 fps, H.264 and AAC, -15.3 LUFS, peak -2.2 dBFS.
+- 1080x1920, 24 fps, H.264 and AAC, -15.3 LUFS, peak -2.1 dBFS.
 - Every Spanish line recognised in the final mix by speech-to-text; «el envase» was heard as «en base», so a native ear should confirm it.
 - No product name, no result on skin, AI disclosure on the end card.
-- Credits: 966 for the episode (476 references and frames, 490 clips and music). Cap 1,100.
+- Credits: 991 for the episode (476 references and frames, 515 clips and music). Cap 1,100.
 
 ## Open
 

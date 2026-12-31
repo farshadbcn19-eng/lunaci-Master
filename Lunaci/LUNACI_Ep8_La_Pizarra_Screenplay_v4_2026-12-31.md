@@ -81,7 +81,7 @@
 | # | زمان | نما | دیالوگ (ES) | معنی فارسی | زیرنویس (EN) |
 |---|---|---|---|---|---|
 | 1 | 0:00–0:03.5 | پدر، نمای نزدیک، با پالتو وارد آستانه‌ی در می‌شود. کارت قلاب | **PADRE:** «¿Vas a empezar con un solo producto?» | می‌خواهی فقط با یک محصول شروع کنی؟ | You’re going to start with only 1 product? |
-| 2 | 0:03.5–0:06 | لونا، نمای نزدیک، کنار تخته برمی‌گردد. کمی جا می‌خورد، بعد لبخند آرام | **LUNA:** «Papá. No avisaste.» | بابا. خبر ندادی. | Dad. You didn’t tell me. |
+| 2 | 0:03.5–0:06 | لونا، نمای نزدیک، کنار تخته برمی‌گردد. کمی جا می‌خورد، بعد لبخند آرام | **LUNA:** «Papá, no me avisaste.» | بابا، به من خبر ندادی. | Dad, you didn’t tell me. |
 | 3 | 0:06–0:09 | پدر، نمای نزدیک، یک قدم داخل اتاق | **PADRE:** «Si falla, no tienes otro.» | اگر نشود، یکی دیگر نداری. | If it fails, you have no other. |
 | 4 | 0:09–0:12.5 | لونا، نمای نزدیک، ماژیک در دست، کنار تخته | **LUNA:** «Me dijiste lo que te preguntabas.» | به من گفتی از خودت چه می‌پرسیدی. | You told me what you used to ask yourself. |
 | 5 | 0:12.5–0:15.5 | پدر، نمای نزدیک، کنار میز. به لونا نگاه می‌کند | **PADRE:** «Si lo usara mi hija…» | اگر دخترم از آن استفاده کند… | If my daughter used it… |

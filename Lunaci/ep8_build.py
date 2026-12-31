@@ -11,7 +11,7 @@ def run(*a): subprocess.run([str(x) for x in a], check=True)
 FULL, IN = (1, .5, .5), (1.16, .45, .35)       # zoom, crop x, crop y
 # clip, in, dur, crop, subtitle, sub start, sub end (inside the part)
 S = [('c01', 2.15, 2.85, FULL, 'You’re going to start|with only 1 product?', .05, 2.6),
-     ('c02', .9, 1.0, FULL, 'Dad.', .25, 1.0), ('c02', 3.45, 1.45, IN, 'You didn’t tell me.', .1, 1.2),
+     ('c02', 2.55, 2.2, FULL, 'Dad, you didn’t tell me.', .4, 2.0),
      ('c03', .45, 1.2, FULL, 'If it fails,', .2, 1.2), ('c03', 3.2, 1.5, IN, 'you have no other.', .05, 1.3),
      ('c04', 1.75, 2.4, FULL, 'You told me what you used|to ask yourself.', .1, 2.2),
      ('c05', 1.5, 2.2, FULL, 'If my daughter used it,', .3, 2.2),
@@ -63,8 +63,7 @@ def part(i):
     if c == 'board': over(T/'q6.png', '1')
     if c == 'c13': over(T/'q13.png', '1')
     if sub: over(T/f's{i:02d}.png', f'between(t,{t0},{t1})')
-    pitch = 'rubberband=pitch=0.89,' if c == 'c02' else ''  # her greeting sits ~2 semitones above her other lines
-    f += f";{a}{pitch}aresample=48000,aformat=channel_layouts=stereo,atrim=0:{d},afade=t=in:d=0.03,afade=t=out:st={d-.05:.3f}:d=0.05[a]"
+    f += f";{a}aresample=48000,aformat=channel_layouts=stereo,atrim=0:{d},afade=t=in:d=0.03,afade=t=out:st={d-.05:.3f}:d=0.05[a]"
     run('ffmpeg', '-v', 'error', '-y', *ins, '-filter_complex', f, '-map', f'[{last}]', '-map', '[a]', '-t', d, *ENC, out)
 with ThreadPoolExecutor(4) as ex: list(ex.map(part, map(int, sys.argv[3:]) if sys.argv[3:] else range(len(S))))
 (T/'l.txt').write_text(''.join(f"file '{i:02d}.mov'\n" for i in range(len(S))))

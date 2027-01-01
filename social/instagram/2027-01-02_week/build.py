@@ -1,6 +1,6 @@
-"""Builds the 2-8 Jan 2027 set: reel «Una sola pregunta», the carousel and the stories.
+"""Builds the 2-8 Jan 2027 set: reels «Una sola pregunta» and «Esta caja», the carousel and the stories.
 Usage: build.py WORK [name...]   WORK holds raw/ (OpenArt clips), src/ep7.mp4 (published Ep7: the only copy with correct box lettering),
-ep8/clips/ (Ep8 clips, music.wav, cut/07.mov = the board shot). Output in WORK/out."""
+src/box_real.png (photo of the real box), src/ep7.wav, ep8/clips/ (Ep8 clips, music.wav, cut/07.mov = the board shot). Output in WORK/out."""
 import sys
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -36,7 +36,7 @@ STORIES = {
     'thu07_1300_3_poll': ('board_luna', .3, (1, .5, .5), '¿Tú empezarías?', 1130),
     'thu07_2100_countdown': ('luna', .3, (1.1, .6, .2), 'Mañana · 20:00', 1100),
     'fri08_1200_1': ('marker', .3, (1, .5, .5), '', 0), 'fri08_1200_2': ('board', 2.8, (1, .5, .5), '', 0), 'fri08_1200_3': ('dad', .3, (1, .5, .5), 'Hoy · 20:00', 1240),
-    'fri08_2010_link': ('turn', 2.0, (1, .5, .5), 'Le encanta. Y lo aparta.', 1290),
+    'fri08_2010_link': ('turn', 2.0, (1, .5, .5), 'Le encanta. Y lo aparta.|Ya está en el perfil.', 1290),
 }
 
 # slide: clip, time, crop y 0-1, zoom, title, line
@@ -85,25 +85,42 @@ def reel_pages():
     P[-1][2] = B.page(1920, "<div style='position:absolute;left:0;top:860px;width:1080px;bottom:0;background:linear-gradient(transparent,rgba(11,11,11,.7) 320px)'></div>" + line('VIERNES · 20:00', 1100, 'hook') + line(AI, 1360, size='font-size:28px'))
     return P + [['rhook', 1920, B.page(1920, shade(930, 400) + line('UNA SOLA<br>PREGUNTA', 1045, 'hook', 'font-size:84px'))]]
 
-def reel():
+def cut(shots, pre, music, vol, out, hook=None):
     inp, f = [], []
-    for i, (c, ss, d, z, _, own) in enumerate(REEL):
-        inp += ['-ss', ss, '-t', d, '-i', src(c), '-i', TMP/f'r{i}.png']
-        f.append(f'[{2*i}:v]{crop(*z)},fps=30,tpad=stop_mode=clone:stop_duration=1,trim=duration={d},setpts=PTS-STARTPTS[x{i}];[x{i}][{2*i+1}:v]overlay,format=yuv420p[v{i}]')
+    for i, (c, ss, d, z, _, own) in enumerate(shots):
+        photo = c == 'photo'
+        inp += (['-i', TMP/'photo.png'] if photo else ['-ss', ss, '-t', d, '-i', src(c)]) + ['-i', TMP/f'{pre}{i}.png']
+        vf = f"scale=2160:-1,zoompan=z='1+.05*on/{round(d*30)}':x='(iw-iw/zoom)/2':y='(ih-ih/zoom)/2':d={round(d*30)}:s=1080x1920:fps=30,setsar=1" if photo else crop(*z)
+        f.append(f'[{2*i}:v]{vf},fps=30,tpad=stop_mode=clone:stop_duration=1,trim=duration={d},setpts=PTS-STARTPTS[x{i}];[x{i}][{2*i+1}:v]overlay,format=yuv420p[v{i}]')
         f.append((f'[{2*i}:a]{B.RATE},apad,' if own else 'anullsrc=r=48000:cl=stereo,') + f'atrim=duration={d},{B.afade(d)}[a{i}]')
-    m = len(REEL); total = sum(s[2] for s in REEL)
-    assert 12 <= total <= 18, total
-    inp += ['-i', TMP/'rhook.png', '-t', total, '-i', W/(E8+'music.wav')]
-    f += [''.join(f'[v{i}][a{i}]' for i in range(m)) + f'concat=n={m}:v=1:a=1[cv][voice]', f"[cv][{2*m}:v]overlay=enable='lt(t,2)',format=yuv420p[v]",
-          f'[{2*m+1}:a]{B.RATE},apad,atrim=duration={total},volume=-4dB,afade=t=in:d=0.2,afade=t=out:st={total-1.9:.2f}:d=1.1[mus]']
-    run('ffmpeg', '-v', 'error', '-y', *inp, '-filter_complex', ';'.join(f+[B.MIX]), '-map', '[v]', '-map', '[a]', '-t', f'{total:.3f}', *B.ENC, OUT/'LUNACI_2027-01-03_Una_sola_pregunta.mp4')
+    m = len(shots); total = sum(s[2] for s in shots)
+    assert 10 <= total <= 18, total
+    inp += ['-i', TMP/f'{hook or pre+"0"}.png', '-t', total, '-i', W/music]
+    f += [''.join(f'[v{i}][a{i}]' for i in range(m)) + f'concat=n={m}:v=1:a=1[cv][voice]', f"[cv][{2*m}:v]overlay=enable='{'lt(t,2)' if hook else 0}',format=yuv420p[v]",
+          f'[{2*m+1}:a]{B.RATE},apad,atrim=duration={total},volume={vol}dB,afade=t=in:d=0.2,afade=t=out:st={total-1.9:.2f}:d=1.1[mus]']
+    run('ffmpeg', '-v', 'error', '-y', *inp, '-filter_complex', ';'.join(f+[B.MIX]), '-map', '[v]', '-map', '[a]', '-t', f'{total:.3f}', *B.ENC, OUT/out)
+
+# the plan's version without the LB design; the photo is framed on the front face, so no product name is readable
+CAJA = [('ep7', 10.25, 1.7, (1, .5, .5), 'LUNA ES FICCIÓN.|Luna is fiction.', 0), ('photo', 0, 3.1, 0, 'ESTA CAJA, NO.|This box is not.', 0),
+        ('ep7', 12.25, 2.05, (1, .5, .5), 'EL NOMBRE ENTERO.|The whole name.', 0), ('photo', 0, 3.6, 0, '¿LA GIRARÍAS?|Would you turn it?', 0)]
+
+def caja_pages():
+    P = [['photo', 1920, B.page(1920, f"<div style='position:absolute;inset:0;background:#E4DED3'></div><img src='file://{W}/src/box_real.png' style='position:absolute;left:-522px;top:-50px;width:2343px'>")]]
+    for i, s in enumerate(CAJA):
+        ph = s[0] == 'photo'; es, _, en = s[4].partition('|'); ink = 'color:#0B0B0B;text-shadow:none;-webkit-text-stroke-color:#0B0B0B;' if ph else ''
+        h = '' if ph or not es else "<div style='position:absolute;left:0;top:0;width:1080px;height:760px;background:linear-gradient(rgba(11,11,11,.72) 45%,transparent)'></div>"
+        note = ('Fotografía real de la caja · Real photo of the box' + ('<br>' + AI if i == len(CAJA)-1 else '')) if ph else ''
+        P.append([f'c{i}', 1920, B.page(1920, h + f"""<div class='t' style='left:40px;width:1000px;text-align:center;top:290px;{ink}'><div class=hook style='font-size:76px;{ink}'>{es}</div><div class=b style='font-size:40px;margin-top:10px'>{en}</div></div>
+<div class='t b' style='left:40px;width:1000px;text-align:center;top:1150px;font-size:30px;line-height:1.5'>{note}</div>""")])
+    return P
 
 if __name__ == '__main__':
-    todo = sys.argv[2:] or ['reel', 'carousel', *STORIES]
+    todo = sys.argv[2:] or ['reel', 'caja', 'carousel', *STORIES]
     OUT.mkdir(exist_ok=True); TMP.mkdir(exist_ok=True)
     with ThreadPoolExecutor(4) as ex:
         P = [*ex.map(story, [n for n in todo if n in STORIES]), *ex.map(slide, range(len(SLIDES)) if 'carousel' in todo else [])]
         stills = [p[0] for p in P]
-        B.render(P + (reel_pages() if 'reel' in todo else []))
+        B.render(P + (reel_pages() if 'reel' in todo else []) + (caja_pages() if 'caja' in todo else []))
         list(ex.map(lambda n: run('ffmpeg', '-v', 'error', '-y', '-i', TMP/f'{n}.png', '-q:v', 2, '-pix_fmt', 'yuvj444p', OUT/f'LUNACI_{n}.jpg'), stills))
-    if 'reel' in todo: reel()
+    if 'reel' in todo: cut(REEL, 'r', E8+'music.wav', -4, 'LUNACI_2027-01-03_Una_sola_pregunta.mp4', 'rhook')
+    if 'caja' in todo: cut(CAJA, 'c', 'src/ep7.wav', -4, 'LUNACI_2027-01-07_Esta_caja.mp4')

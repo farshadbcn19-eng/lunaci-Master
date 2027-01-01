@@ -1,22 +1,24 @@
 # LUNACI · Instagram · 2 – 8 Jan 2027
 
-*Production record of the founder's plan v2 (1 Jan 2027, PDF in Drive). Replaces the rows from 3 Jan on in `../2027-01-01_week/README.md`. All times Madrid. Nothing here is published; the founder approves and posts each item.*
+*Production record of the founder's plan v2 (1 Jan 2027, PDF in Drive). Replaces the rows from 3 Jan on in `../2027-01-01_week/README.md`. All times Madrid. On 1 Jan, about 20:30, the founder asked Claude to plan the whole week with its own captions and to publish it: «خودت پست ها و ریلی ها را انتشار بده»; then: «من ریلز اصلی جمعه ساعت ۸ خودم انتشار میدم تو باید ایام‌هفته را تو باید انتشار بدی». So the founder posts only Ep8 (Fri 8 Jan, 20:00).*
+
+**Publishing queue: `publish.json`** (Madrid time → Windsor action on `instagram`, account 17841403531100261). One scheduled task per slot, and a check every evening at 21:37.
 
 Build: `python3 build.py WORK [reel] [carousel] [story name...]`. Finished files are not in this public repo. Cost: 0 credits.
 
 | When | What | Files | State |
 |---|---|---|---|
-| Sat 2, 13:00 | Story, 3 frames, link to Ep7 | `LUNACI_sat02_1300_*` | approved 1 Jan, founder posts |
-| Sun 3, 12:00 | Story, 3 frames, question box | `LUNACI_sun03_1200_*` | approved 1 Jan, founder posts |
-| **Sun 3, 20:00** | **Reel «Una sola pregunta»** | `LUNACI_2027-01-03_Una_sola_pregunta.mp4` | approved 1 Jan, founder posts |
-| Mon 4, 13:00 | Story, 3 frames, poll | `LUNACI_mon04_1300_*` | made, to approve |
-| **Mon 4, 20:00** | **Carousel «¿Se ve o se recuerda?»** | `LUNACI_carousel_1..7` | made, to approve |
-| Tue 5, 12:00 | Story, 2 frames | `LUNACI_tue05_1200_*` | made, to approve |
-| Wed 6, 12:00 | Story, 2 frames | `LUNACI_wed06_1200_*` | made; frame 2 depends on the Thursday decision |
-| Thu 7, 13:00 and 21:00 | Stories, poll and countdown | `LUNACI_thu07_*` | made, to approve |
-| **Thu 7, 20:00** | **Reel «Estas dos cajas»** | not made | waits for the founder's yes or no on the LB design |
-| Fri 8, 12:00 and 20:10 | Stories | `LUNACI_fri08_*` | made, to approve |
-| **Fri 8, 20:00** | **Ep8 «La pizarra»** | `LUNACI_Ep8_La_Pizarra_FINAL.mp4` (cut v7) | locked |
+| Sat 2, 13:00 | Story, 3 frames, link to Ep7 | `LUNACI_sat02_1300_*` | scheduled, Claude posts |
+| Sun 3, 12:00 | Story, 3 frames, question box | `LUNACI_sun03_1200_*` | scheduled, Claude posts |
+| **Sun 3, 20:00** | **Reel «Una sola pregunta»** | `LUNACI_2027-01-03_Una_sola_pregunta.mp4` | scheduled, Claude posts |
+| Mon 4, 13:00 | Story, 3 frames, poll | `LUNACI_mon04_1300_*` | scheduled, Claude posts |
+| **Mon 4, 20:00** | **Carousel «¿Se ve o se recuerda?»** | `LUNACI_carousel_1..7` | scheduled, Claude posts |
+| Tue 5, 12:00 | Story, 2 frames | `LUNACI_tue05_1200_*` | scheduled, Claude posts |
+| Wed 6, 12:00 | Story, 2 frames | `LUNACI_wed06_1200_*` | scheduled, Claude posts |
+| Thu 7, 13:00 and 21:00 | Stories, poll and countdown | `LUNACI_thu07_*` | scheduled, Claude posts |
+| **Thu 7, 20:00** | **Reel «Esta caja»** (the plan's version without LB) | `LUNACI_2027-01-07_Esta_caja.mp4` | scheduled, Claude posts |
+| Fri 8, 12:00 and 20:10 | Stories | `LUNACI_fri08_*` | scheduled, Claude posts |
+| **Fri 8, 20:00** | **Ep8 «La pizarra»** | `LUNACI_Ep8_La_Pizarra_FINAL.mp4` (cut v7) | locked, the founder posts |
 
 ## Where production differs from the plan
 
@@ -26,11 +28,13 @@ Build: `python3 build.py WORK [reel] [carousel] [story name...]`. Finished files
 - **Box images come from the published Ep7.** Only that version has the correct lettering on the boxes. It is 720 px wide, scaled to 1080.
 - **«Tápala / Tápalo»** uses the hand over the three plain objects from Ep7.
 
-## Open before Thursday
+- **Thursday shows one box, not two.** The founder has not said yes to LB as fact, so the plan's fallback is used, with the real photo of the box framed on the front face (no product name readable).
+- **Stories have no stickers.** The API cannot add a link, poll, question or countdown. The texts work without them.
 
-- «Luna es ficción. Estas dos cajas, no.» would sit on AI-generated images of the boxes. Use the real design file or a real photo for at least one shot, and keep the AI label. Needs the founder's confirmation that LB may be shown as fact.
+## Open
+
 - Spanish copy has not been read by a native speaker.
 
 ## Captions
 
-As written in plan v2 (Sunday, Monday, Thursday), unchanged. Carousel cover alt text: «Dos cajas de LUNACI sobre una mesa de madera. Imagen generada con IA.»
+In `publish.json`. Sunday and Monday as in plan v2; Thursday rewritten for the one-box version.

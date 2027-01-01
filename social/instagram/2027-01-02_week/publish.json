@@ -1,0 +1,109 @@
+{
+ "2027-01-02 13:00": {
+  "action": "create_story",
+  "image_urls": [
+   "https://cdn.openart.ai/openart-uploads/production/2027-01/create-image/wlBs7cL9qjvAZLjvqfd5/LUNACI_sat02_1300_1_1798831885060_5ad6a320.jpg",
+   "https://cdn.openart.ai/openart-uploads/production/2027-01/create-image/wlBs7cL9qjvAZLjvqfd5/LUNACI_sat02_1300_2_1798831885890_b86b76f9.jpg",
+   "https://cdn.openart.ai/openart-uploads/production/2027-01/create-image/wlBs7cL9qjvAZLjvqfd5/LUNACI_sat02_1300_3_link_1798831886736_26271c74.jpg"
+  ]
+ },
+ "2027-01-03 12:00": {
+  "action": "create_story",
+  "image_urls": [
+   "https://cdn.openart.ai/openart-uploads/production/2027-01/create-image/wlBs7cL9qjvAZLjvqfd5/LUNACI_sun03_1200_1_1798831887699_e9100f84.jpg",
+   "https://cdn.openart.ai/openart-uploads/production/2027-01/create-image/wlBs7cL9qjvAZLjvqfd5/LUNACI_sun03_1200_2_1798831888535_99c839d4.jpg",
+   "https://cdn.openart.ai/openart-uploads/production/2027-01/create-image/wlBs7cL9qjvAZLjvqfd5/LUNACI_sun03_1200_3_question_1798831889400_c8b75769.jpg"
+  ]
+ },
+ "2027-01-03 20:00": {
+  "action": "create_video_post",
+  "video_url": "https://cdn.openart.ai/openart-uploads/production/2027-01/create-video/wlBs7cL9qjvAZLjvqfd5/LUNACI_2027-01-03_Una_sola_pregunta_1798831877058_1cf1f7cb.mp4",
+  "is_ai_generated": true,
+  "caption": "Envíaselo a quien te enseñó a elegir.\n\nAntes de hacer nada, su padre se hacía una pregunta. Este viernes, Luna la escribe en la pizarra.\n\nSend this to the person who taught you how to choose.\nBefore making anything, her father asked himself one question. This Friday, Luna writes it on the board.\n\nPelícula generada con IA, con LUNA, la musa digital oficial de LUNACI.\nAI-generated film featuring LUNA, the official digital muse of LUNACI.\n\n#LUNACI #TheLUNACIUniverse #Barcelona #AIFilm"
+ },
+ "2027-01-04 13:00": {
+  "action": "create_story",
+  "image_urls": [
+   "https://cdn.openart.ai/openart-uploads/production/2027-01/create-image/wlBs7cL9qjvAZLjvqfd5/LUNACI_mon04_1300_1_1798831890145_36ff0cee.jpg",
+   "https://cdn.openart.ai/openart-uploads/production/2027-01/create-image/wlBs7cL9qjvAZLjvqfd5/LUNACI_mon04_1300_2_1798831890832_9060e413.jpg",
+   "https://cdn.openart.ai/openart-uploads/production/2027-01/create-image/wlBs7cL9qjvAZLjvqfd5/LUNACI_mon04_1300_3_poll_1798831891788_40f0d2cb.jpg"
+  ]
+ },
+ "2027-01-04 20:00": {
+  "action": "create_carousel_post",
+  "is_ai_generated": true,
+  "items": [
+   {
+    "image_url": "https://cdn.openart.ai/openart-uploads/production/2027-01/create-image/wlBs7cL9qjvAZLjvqfd5/LUNACI_carousel_1_1798831878690_fa0ba307.jpg",
+    "alt_text": "Dos cajas de LUNACI sobre una mesa de madera. Imagen generada con IA."
+   },
+   {
+    "image_url": "https://cdn.openart.ai/openart-uploads/production/2027-01/create-image/wlBs7cL9qjvAZLjvqfd5/LUNACI_carousel_2_1798831879461_d144b256.jpg"
+   },
+   {
+    "image_url": "https://cdn.openart.ai/openart-uploads/production/2027-01/create-image/wlBs7cL9qjvAZLjvqfd5/LUNACI_carousel_3_1798831880283_4300ec29.jpg"
+   },
+   {
+    "image_url": "https://cdn.openart.ai/openart-uploads/production/2027-01/create-image/wlBs7cL9qjvAZLjvqfd5/LUNACI_carousel_4_1798831880945_92d287a3.jpg"
+   },
+   {
+    "image_url": "https://cdn.openart.ai/openart-uploads/production/2027-01/create-image/wlBs7cL9qjvAZLjvqfd5/LUNACI_carousel_5_1798831881799_5d1dd21e.jpg"
+   },
+   {
+    "image_url": "https://cdn.openart.ai/openart-uploads/production/2027-01/create-image/wlBs7cL9qjvAZLjvqfd5/LUNACI_carousel_6_1798831882667_503d07a5.jpg"
+   },
+   {
+    "image_url": "https://cdn.openart.ai/openart-uploads/production/2027-01/create-image/wlBs7cL9qjvAZLjvqfd5/LUNACI_carousel_7_1798831883567_07637d9b.jpg"
+   }
+  ],
+  "caption": "¿Qué envase recuerdas sin mirarlo? Dinos uno en comentarios.\n\nHay cajas que se ven enseguida y se olvidan igual de rápido. Para nosotros, recordar vale más. En el episodio 7, Luna tuvo que elegir entre dos. Esta es una prueba sencilla para hacerlo en casa.\n\nWhich packaging do you remember without looking at it? Tell us one in the comments.\nSome boxes are seen at once and forgotten just as fast. To us, being remembered matters more. In episode 7, Luna had to choose between two. Here is a simple test to try at home.\n\nPelícula generada con IA, con LUNA, la musa digital oficial de LUNACI.\nAI-generated film featuring LUNA, the official digital muse of LUNACI.\n\n#LUNACI #TheLUNACIUniverse #Barcelona #Packaging #AIFilm"
+ },
+ "2027-01-05 12:00": {
+  "action": "create_story",
+  "image_urls": [
+   "https://cdn.openart.ai/openart-uploads/production/2027-01/create-image/wlBs7cL9qjvAZLjvqfd5/LUNACI_tue05_1200_1_1798831892767_02d11823.jpg",
+   "https://cdn.openart.ai/openart-uploads/production/2027-01/create-image/wlBs7cL9qjvAZLjvqfd5/LUNACI_tue05_1200_2_1798831893538_e366c5dc.jpg"
+  ]
+ },
+ "2027-01-06 12:00": {
+  "action": "create_story",
+  "image_urls": [
+   "https://cdn.openart.ai/openart-uploads/production/2027-01/create-image/wlBs7cL9qjvAZLjvqfd5/LUNACI_wed06_1200_1_1798831894150_99619ab0.jpg",
+   "https://cdn.openart.ai/openart-uploads/production/2027-01/create-image/wlBs7cL9qjvAZLjvqfd5/LUNACI_wed06_1200_2_1798831894767_d2796ec3.jpg"
+  ]
+ },
+ "2027-01-07 13:00": {
+  "action": "create_story",
+  "image_urls": [
+   "https://cdn.openart.ai/openart-uploads/production/2027-01/create-image/wlBs7cL9qjvAZLjvqfd5/LUNACI_thu07_1300_1_1798831895514_edb73d53.jpg",
+   "https://cdn.openart.ai/openart-uploads/production/2027-01/create-image/wlBs7cL9qjvAZLjvqfd5/LUNACI_thu07_1300_2_1798831896452_7f963f06.jpg",
+   "https://cdn.openart.ai/openart-uploads/production/2027-01/create-image/wlBs7cL9qjvAZLjvqfd5/LUNACI_thu07_1300_3_poll_1798831897124_5d663090.jpg"
+  ]
+ },
+ "2027-01-07 20:00": {
+  "action": "create_video_post",
+  "video_url": "https://cdn.openart.ai/openart-uploads/production/2027-01/create-video/wlBs7cL9qjvAZLjvqfd5/LUNACI_2027-01-07_Esta_caja_1798831877957_aa2dcfff.mp4",
+  "is_ai_generated": true,
+  "caption": "¿La girarías? Dinos sí o no.\n\nLuna es ficción. La caja, no. El nombre de LUNACI no cabe en una sola cara. Hay que girarla para leerlo entero.\n\nWould you turn it? Tell us yes or no.\nLuna is fiction. The box is not. The name LUNACI does not fit on one side. You have to turn the box to read all of it.\n\nLa fotografía de la caja es real. El resto es una película generada con IA, con LUNA, la musa digital oficial de LUNACI.\nThe photo of the box is real. The rest is an AI-generated film featuring LUNA, the official digital muse of LUNACI.\n\n#LUNACI #TheLUNACIUniverse #Barcelona #Packaging #AIFilm"
+ },
+ "2027-01-07 21:00": {
+  "action": "create_story",
+  "image_urls": [
+   "https://cdn.openart.ai/openart-uploads/production/2027-01/create-image/wlBs7cL9qjvAZLjvqfd5/LUNACI_thu07_2100_countdown_1798831898092_49a41979.jpg"
+  ]
+ },
+ "2027-01-08 12:00": {
+  "action": "create_story",
+  "image_urls": [
+   "https://cdn.openart.ai/openart-uploads/production/2027-01/create-image/wlBs7cL9qjvAZLjvqfd5/LUNACI_fri08_1200_1_1798831898724_ecfe4ae7.jpg",
+   "https://cdn.openart.ai/openart-uploads/production/2027-01/create-image/wlBs7cL9qjvAZLjvqfd5/LUNACI_fri08_1200_2_1798831899568_348e74c7.jpg",
+   "https://cdn.openart.ai/openart-uploads/production/2027-01/create-image/wlBs7cL9qjvAZLjvqfd5/LUNACI_fri08_1200_3_1798831900307_187f75d8.jpg"
+  ]
+ },
+ "2027-01-08 20:10": {
+  "action": "create_story",
+  "image_urls": [
+   "https://cdn.openart.ai/openart-uploads/production/2027-01/create-image/wlBs7cL9qjvAZLjvqfd5/LUNACI_fri08_2010_link_1798831901049_3144e1a4.jpg"
+  ]
+ }
+}

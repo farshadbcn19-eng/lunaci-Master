@@ -63,6 +63,8 @@
 
 ## قلاب
 
+> **۱ ژانویه، نظر بنیان‌گذار:** قلاب تصویری عوض شد: **SOLO UNO. SI FALLA, NO HAY OTRO.** روی تک‌شیء، ۱٫۷ ثانیه، قبل از نمای ۱. پایان هم ۱٫۶ ثانیه سکوت کامل روی لونا گرفت. جزئیات در `LUNACI_Ep8_production_record.md`.
+
 | لایه | ۰ تا ۳٫۵ ثانیه | English | hookscore |
 |---|---|---|---|
 | گفته‌شده (پدر) | «¿Vas a empezar con un solo producto?» | You’re going to start with only 1 product? | ۶۲٫۲ OK |

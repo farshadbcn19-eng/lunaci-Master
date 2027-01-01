@@ -1,6 +1,6 @@
 # Ep8 «La pizarra» · production record
 
-Cut v4, 1 Jan 2027. **Not published. Waiting for the founder's approval of the cut.** Planned slot: Fri 8 Jan 2027, 20:00 Madrid.
+Cut v5, 1 Jan 2027. **Not published. Waiting for the founder's approval of the cut.** Planned slot: Fri 8 Jan 2027, 20:00 Madrid.
 Screenplay: `LUNACI_Ep8_La_Pizarra_Screenplay_v4_2026-12-31.md`. Edit: `ep8_build.py`. The video itself is not in this public repo.
 
 ## Sources (OpenArt, project Lunaci, folder «Ep8 La pizarra»)
@@ -14,7 +14,7 @@ Screenplay: `LUNACI_Ep8_La_Pizarra_Screenplay_v4_2026-12-31.md`. Edit: `ep8_buil
 | 5 and 6 | JHI26AWwhr9tG00gOoGO | yes; the voice runs on over the board (frame sWwCDNwStl68M53vTGpE) |
 | 7 | OOnS0E21SdkW9jkIJQ3V | no, replaced by the hand and eyes inserts |
 | 8 | AGL8lJetUttTOQQDlEJN | yes |
-| 9 | aBFIKkjM3jQPZ4Pnzyjs | yes |
+| 9 | dMEZaJreLVFtZQ6GAq35 | yes, take 2 (in take 1 aBFIKkjM3jQPZ4Pnzyjs the cube shrank); starts on shot 8's last frame |
 | 10 | T9ZF5fOxYjBVRrVteDX7 | yes |
 | 11 | TXZofTQ1oVcL7mxuKNFb | yes |
 | 12 | rauna0aWCp9GrABWhahL | yes |
@@ -31,16 +31,17 @@ Screenplay: `LUNACI_Ep8_La_Pizarra_Screenplay_v4_2026-12-31.md`. Edit: `ep8_buil
 - Opening (founder's notes): 2 s, a hand takes one of two objects away and one is left, with «SOLO UN PRODUCTO. SI FALLA, NO HAY OTRO.» from frame 1. It replaces the card on shot 1.
 - Shot 7 is now two inserts, hand then eyes. Slow push-ins on shots 1, 4, 8 and 11.
 - The board gets 3 s: the whole board first, then closer.
-- Ending (founder's notes): shot 13 moved before the father's last line. After «Entonces no tienes ninguno.» 1.8 s of full silence on Luna, still, then the end card with the last phrase of the music.
-- 40.6 s instead of 43 s: pauses inside shots 3, 8 and 9 were cut out, each behind a change of framing.
+- Ending (founder's notes): shot 13 moved before the father's last line. After «Entonces no tienes ninguno.» 1.8 s on Luna, still, with room tone only and no music, then the end card with the last phrase of the music.
+- Continuity (founder's notes): shot 13 cropped above the table, which had lost three of its objects; tighter frame on the father in shot 12; stray lettering on the card in shot 9 removed in the edit. Left as is: Luna stands in shot 13, window frames differ between shots.
+- 41.2 s instead of 43 s: pauses inside shots 3 and 8 were cut out, each behind a change of framing.
 - The question on the board is drawn in the edit, in shots 6 and 13.
 
 ## Checks
 
-- 1080x1920, 24 fps, H.264 and AAC, -15.1 LUFS, peak -2.6 dBFS.
-- Every Spanish line recognised in the final mix by speech-to-text.
+- 1080x1920, 24 fps, H.264 and AAC, -15.2 LUFS, peak -2.7 dBFS.
+- Every Spanish line recognised in the final mix by speech-to-text, except «el envase», heard as «en base» in the mix and correctly in the clip alone. A native ear should confirm it.
 - No product name, no result on skin, AI disclosure on the end card.
-- Credits: 1,066 for the episode (476 references and frames, 590 clips and music). Cap 1,100.
+- Credits: 1,091 for the episode (476 references and frames, 615 clips and music). Cap 1,100.
 
 ## Open
 

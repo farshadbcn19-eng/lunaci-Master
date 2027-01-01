@@ -1,5 +1,7 @@
 # LUNACI · Instagram · 31 Dec 2026 – 8 Jan 2027
 
+**From 2 Jan on, replaced by `../2027-01-02_week/README.md`.**
+
 *Draft, 31 Dec 2026, waiting for the founder's approval. All times Madrid. Replaces the 1–8 Jan rows of `LUNACI_IG_Plan_v3`. One plan only: the seven paused tasks of the parallel week plan stay off.*
 
 ## What the numbers say (Windsor, 31 Dec)

@@ -6,9 +6,9 @@ Build: `python3 build.py WORK [reel] [carousel] [story name...]`. Finished files
 
 | When | What | Files | State |
 |---|---|---|---|
-| Sat 2, 13:00 | Story, 3 frames, link to Ep7 | `LUNACI_sat02_1300_*` | made, to approve |
-| Sun 3, 12:00 | Story, 3 frames, question box | `LUNACI_sun03_1200_*` | made, to approve |
-| **Sun 3, 20:00** | **Reel «Una sola pregunta»** | `LUNACI_2027-01-03_Una_sola_pregunta.mp4` | made, to approve |
+| Sat 2, 13:00 | Story, 3 frames, link to Ep7 | `LUNACI_sat02_1300_*` | approved 1 Jan, founder posts |
+| Sun 3, 12:00 | Story, 3 frames, question box | `LUNACI_sun03_1200_*` | approved 1 Jan, founder posts |
+| **Sun 3, 20:00** | **Reel «Una sola pregunta»** | `LUNACI_2027-01-03_Una_sola_pregunta.mp4` | approved 1 Jan, founder posts |
 | Mon 4, 13:00 | Story, 3 frames, poll | `LUNACI_mon04_1300_*` | made, to approve |
 | **Mon 4, 20:00** | **Carousel «¿Se ve o se recuerda?»** | `LUNACI_carousel_1..7` | made, to approve |
 | Tue 5, 12:00 | Story, 2 frames | `LUNACI_tue05_1200_*` | made, to approve |

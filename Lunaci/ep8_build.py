@@ -19,8 +19,8 @@ S = [('hookclip', 1.25, 2.0, FULL, '', 0, 0),  # one of two objects is taken awa
      ('board', 0, 3.0, (1, .48, .42, .28), 'would it be good for her?', .1, 2.4),
      ('hand', 1.0, 1.4, FULL, '', 0, 0), ('eye', 2.0, 1.7, FULL, '', 0, 0),
      ('c08', .3, 1.4, (1.16, .45, .5), 'I love the colour.', .1, 1.4), ('c08', 3.65, 2.35, (1, .5, .3, .1), 'But it isn’t an answer.', .1, 1.7),
-     ('c09', 0, 1.75, (1.1, .5, .3), 'And this one,', .8, 1.75),  # starts on shot 8's last frame and framing
-     ('c09', 1.75, 1.55, (1.3, .5, .1), 'the packaging.', .3, 1.4), ('c09', 3.3, 1.4, (1.3, .5, .1), 'Not that either.', .35, 1.3),  # closer: the card on the table stays out of frame
+     ('c09', 0, 1.75, (1.1, .5, 0, .1818), 'And this one,', .8, 1.75),  # starts on shot 8's last frame and framing
+     ('c09', 1.75, 1.55, (1.3, .5, .118), 'the packaging.', .3, 1.4), ('c09', 3.3, 1.4, (1.3, .5, .118), 'Not that either.', .35, 1.3),  # closer: the card on the table stays out of frame
      ('c10', 3.1, 1.7, FULL, 'And that one?', .55, 1.5),
      ('c11', 1.9, 2.7, (1, .6, .3, .16), 'I don’t have a reason yet.', .85, 2.5),
      ('c13', .9, 1.4, (1.5, 1, .28), '', 0, 0),
@@ -59,15 +59,20 @@ def part(i):
     else:
         ins = ['-ss', ss, '-i', W/f'{c}.mp4']
         if i == len(S)-2: a = '[0:a]volume=0,'  # the clip's own noise swells in the pause; the steady room tone stays
-        v = f"scale={round(1080*z)}:{round(1920*z)}:force_original_aspect_ratio=increase:flags=lanczos,crop=1080:1920:(iw-1080)*{cx}:(ih-1920)*{cy},unsharp=5:5:0.4,setsar=1,fps=24"
-    if push:  # 2x upscale first, so the slow move does not jitter
-        v += f",scale=2160:3840:flags=bicubic,zoompan=z='1+{push[0]}*on/{d*24}':x='(iw-iw/zoom)*{cx}':y='(ih-ih/zoom)*{cy}':d=1:s=1080x1920:fps=24,setsar=1"
+        if c == 'c09' and push: cy0, move = .3, 'pow(on/{n},2)*(3-2*on/{n})'  # eases from shot 8's framing into the closer one
+        else: cy0, move = cy, 'on/{n}'
+        v = f"scale={round(1080*z)}:{round(1920*z)}:force_original_aspect_ratio=increase:flags=lanczos,crop=1080:1920:(iw-1080)*{cx}:(ih-1920)*{cy0},unsharp=5:5:0.4,setsar=1,fps=24"
+    if push:
+        if c == 'board': move = 'on/{n}'
+        move = move.format(n=round(d*24))  # 2x upscale first, so the slow move does not jitter
+        v += f",scale=2160:3840:flags=bicubic,zoompan=z='1+{push[0]}*{move}':x='(iw-iw/zoom)*{cx}':y='(ih-ih/zoom)*{cy}':d=1:s=1080x1920:fps=24,setsar=1"
     f, n, last = f'[0:v]{v}[v0]', len([x for x in ins if x == '-i']), 'v0'
     def over(png, en):
         nonlocal f, n, last
         ins.extend(['-loop', 1, '-framerate', 24, '-i', png]); f += f";[{last}][{n}:v]overlay=0:0:enable='{en}'[v{n}x]"; last = f'v{n}x'; n += 1
     if c == 'hookclip': over(T/'hook.png', '1')
-    if c == 'c10': over(W/'objects.png', '1')  # the three objects already set aside, see ep8_objects.py
+    if c == 'c10':  # the three objects already set aside, see ep8_objects.py; 3% crop takes a bright sliver off the right edge
+        over(W/'objects.png', '1'); f += f';[{last}]scale=1112:1978:flags=lanczos,crop=1080:1920:0:58[z]'; last = 'z'
     if c == 'c13': over(T/'q13.png', '1')
     if sub: over(T/f's{i:02d}.png', f'between(t,{t0},{t1})')
     f += f";{a}aresample=48000,aformat=channel_layouts=stereo,atrim=0:{d},afade=t=in:d=0.03,afade=t=out:st={d-.05:.3f}:d=0.05[a]"
@@ -77,12 +82,12 @@ with ThreadPoolExecutor(4) as ex: list(ex.map(part, map(int, sys.argv[3:]) if sy
 run('ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', 0, '-i', T/'l.txt', '-c', 'copy', T/'all.mov')
 D = sum(s[2] for s in S)
 A = sum(s[2] for s in S[:-2]) - .12; B = A + .12 + S[-2][2]  # no music from the father's last word to the end card, only room tone
-run('ffmpeg', '-v', 'error', '-y', '-i', T/'all.mov', '-f', 'lavfi', '-i', 'anoisesrc=c=brown:r=48000:a=0.5', '-ss', 2, '-i', W/'music.wav', '-ss', 37.9, '-i', W/'music.wav',
+run('ffmpeg', '-v', 'error', '-y', '-i', T/'all.mov', '-f', 'lavfi', '-i', 'anoisesrc=c=brown:r=48000:a=0.5:s=8', '-ss', 2, '-i', W/'music.wav', '-ss', 37.9, '-i', W/'music.wav',
     '-f', 'lavfi', '-i', "aevalsrc='.16*gte(t,1.2)*exp(-4*(t-1.2))*(sin(2*PI*98*t)+.5*sin(2*PI*196*t)+.2*sin(2*PI*294*t))':s=48000:d=3",  # one soft low hit as the object leaves the table
     '-filter_complex',
     "[0:a]highpass=f=75,dynaudnorm=f=250:g=9:m=6:s=8,loudnorm=I=-16:TP=-2,aresample=48000,asplit=2[d][sc];[1:a]highpass=f=70,lowpass=f=1400,volume=-18dB,aformat=channel_layouts=stereo[b];"
     f"[2:a]aresample=48000,aformat=channel_layouts=stereo,volume=-10dB,afade=t=out:st={A-.6:.2f}:d=0.6[m0];[m0][sc]sidechaincompress=threshold=0.03:ratio=5:attack=30:release=450[m];"
     f"[3:a]aresample=48000,aformat=channel_layouts=stereo,volume=-10dB,afade=t=in:d=0.4,adelay={round(B*1000)}:all=1[e];"
-    f"[4:a]aformat=channel_layouts=stereo[h];[d][b][m][e][h]amix=inputs=5:duration=first:normalize=0,afade=t=out:st={D-1:.2f}:d=1,loudnorm=I=-14:TP=-2.5:LRA=11,aresample=48000,alimiter=limit=0.7:level=false[a]",
+    f"[4:a]aformat=channel_layouts=stereo[h];[d][b][m][e][h]amix=inputs=5:duration=first:normalize=0,afade=t=out:st={D-1:.2f}:d=1,loudnorm=I=-14:TP=-2.5:LRA=11,aresample=48000,alimiter=limit=0.6:level=false[a]",
     '-map', '0:v', '-map', '[a]', '-c:v', 'libx264', '-crf', 19, '-preset', 'fast', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', '-t', D, OUT)
 print(f'duration {D:.2f} no music {A:.2f}-{B:.2f}')

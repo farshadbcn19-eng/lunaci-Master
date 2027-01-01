@@ -1,6 +1,6 @@
 # Ep8 «La pizarra» · production record
 
-Cut v6, 1 Jan 2027. **Not published. Waiting for the founder's approval of the cut.** Planned slot: Fri 8 Jan 2027, 20:00 Madrid.
+Cut v7, 1 Jan 2027. **Picture locked by the founder. Not published.** File `LUNACI_Ep8_La_Pizarra_FINAL.mp4`, sha256 starts `a4d1a301647ea3d9`. Planned slot: Fri 8 Jan 2027, 20:00 Madrid.
 Screenplay: `LUNACI_Ep8_La_Pizarra_Screenplay_v4_2026-12-31.md`. Edit: `ep8_build.py`. The video itself is not in this public repo.
 
 ## Sources (OpenArt, project Lunaci, folder «Ep8 La pizarra»)
@@ -32,13 +32,13 @@ Screenplay: `LUNACI_Ep8_La_Pizarra_Screenplay_v4_2026-12-31.md`. Edit: `ep8_buil
 - Shot 7 is now two inserts, hand then eyes. Slow push-ins on shots 1, 4, 8 and 11.
 - The board gets 3 s: the whole board first, then closer.
 - Ending (founder's notes): shot 13 moved before the father's last line. After «Entonces no tienes ninguno.» 1.8 s on Luna, still, with room tone only and no music, then the end card with the last phrase of the music.
-- Continuity (founder's notes): shot 13 cropped above the table, which had lost three of its objects; tighter frame on the father in shot 12; tighter frame in shot 9 from the lift on, so the card on the table stays out of frame; in shot 10 the cube, tube and card are composited next to the cup from our own stills (`ep8_objects.py`). Left as is: Luna stands in shot 13, window frames differ between shots.
+- Continuity (founder's notes): shot 13 cropped above the table, which had lost three of its objects; tighter frame on the father in shot 12; slow push into a tighter frame in shot 9, so the card on the table stays out of frame; in shot 10 the cube, tube and card are composited next to the cup from our own stills (`ep8_objects.py`). Left as is: Luna stands in shot 13, window frames differ between shots.
 - 41.2 s instead of 43 s: pauses inside shots 3 and 8 were cut out, each behind a change of framing.
 - The question on the board is drawn in the edit, in shots 6 and 13.
 
 ## Checks
 
-- 1080x1920, 24 fps, H.264 and AAC, -15.2 LUFS, peak -2.5 dBFS.
+- 1080x1920, 24 fps, H.264 and AAC, -15.5 LUFS, peak -2.1 dBFS.
 - Every Spanish line recognised in the final mix by speech-to-text, except «el envase», heard as «en base» in the mix and correctly in the clip alone. A native ear should confirm it.
 - No product name, no result on skin, AI disclosure on the end card.
 - Credits: 1,091 for the episode (476 references and frames, 615 clips and music). Cap 1,100.
@@ -46,4 +46,4 @@ Screenplay: `LUNACI_Ep8_La_Pizarra_Screenplay_v4_2026-12-31.md`. Edit: `ep8_buil
 ## Open
 
 - Native Spanish review, above all shots 4, 8 and 9.
-- Founder's approval of the cut, then of publishing.
+- The founder publishes by hand on Fri 8 Jan 2027, 20:00 Madrid.

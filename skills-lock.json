@@ -97,6 +97,12 @@
       "skillPath": "skills/penetration-testing-with-strix/SKILL.md",
       "computedHash": "9e6b38534b728c0c2ea7ceee52fb23357cba25a96da7b239ad7c2029270527eb"
     },
+    "persian-writing": {
+      "source": "ali2000hos/persian-writing",
+      "sourceType": "github",
+      "skillPath": "SKILL.md",
+      "computedHash": "f2c8fdf6c8c8fb7b4e1d74063e52865189b1c8a58b3237e9dab3f754f9182c01"
+    },
     "pinned-comment": {
       "source": "charlie947/social-media-skills",
       "sourceType": "github",

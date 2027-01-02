@@ -68,22 +68,29 @@ function lunaci_as_messages( $raw ) {
 	return $clean;
 }
 
-/** Counts this message; false once a limit is reached. */
+/** Counts this message; false once a limit is reached, or if it cannot be counted. */
 function lunaci_as_within_limits() {
-	// shortcut: read-then-write counters can undercount under simultaneous requests; also set a monthly limit in the Claude Console.
+	global $wpdb;
+	// One request at a time, so simultaneous messages cannot pass the limits together. Named per database: MySQL locks are server-wide.
+	$lock = 'lunaci_as_' . md5( DB_NAME );
+	if ( '1' !== (string) $wpdb->get_var( $wpdb->prepare( 'SELECT GET_LOCK(%s, 5)', $lock ) ) ) {
+		return false;
+	}
 	$limits = array(
 		'lunaci_as_ip_' . md5( $_SERVER['REMOTE_ADDR'] ?? 'unknown' ) => array( LUNACI_AS_IP_LIMIT, HOUR_IN_SECONDS ),
 		'lunaci_as_day_' . gmdate( 'Ymd' )                            => array( LUNACI_AS_DAY_LIMIT, DAY_IN_SECONDS ),
 	);
+	$within = true;
 	foreach ( $limits as $key => $limit ) {
 		if ( (int) get_transient( $key ) >= $limit[0] ) {
-			return false;
+			$within = false;
 		}
 	}
-	foreach ( $limits as $key => $limit ) {
+	foreach ( $within ? $limits : array() as $key => $limit ) {
 		set_transient( $key, (int) get_transient( $key ) + 1, $limit[1] );
 	}
-	return true;
+	$wpdb->query( $wpdb->prepare( 'SELECT RELEASE_LOCK(%s)', $lock ) );
+	return $within;
 }
 
 function lunaci_as_text( $html ) {

@@ -35,7 +35,7 @@ $pages = array(
 		'after'   => array( 9 => 'Security', 10 => 'Changes to This Policy', 11 => 'Contact' ),
 		'text'    => array(
 			'Our website offers an optional assistant that uses artificial intelligence to answer questions about our products, shipping and returns. Its replies are generated automatically and may contain mistakes. It makes no decisions about you and has no access to your orders or account.',
-			'<strong>What is processed.</strong> The messages you write and the replies you receive. Please do not include personal, payment or health details. To prevent misuse, we also keep a coded form of your IP address for about one hour after your last message. It is not sent to the AI provider.',
+			'<strong>What is processed.</strong> The messages you write and the replies you receive. Please do not include personal, payment or health details. To prevent misuse, we also keep a coded form of your IP address, which is usually deleted within about a day of your last message. It is not sent to the AI provider.',
 			'<strong>Purpose and legal basis.</strong> Answering your questions and protecting the service from misuse — Legitimate interest.',
 			'<strong>Who receives it.</strong> Our provider, Anthropic Ireland, Limited, processes the messages on our behalf and may not use them to train its models. Where data is transferred outside the EEA, Standard Contractual Clauses apply.',
 			'<strong>How long it is kept.</strong> We do not store conversations on our website. Anthropic deletes messages within 30 days, unless the law requires longer or a message is flagged under its usage policy, in which case it may be kept for up to 2 years.',
@@ -49,7 +49,7 @@ $pages = array(
 		'after'   => array( 9 => 'Seguridad', 10 => 'Cambios en esta Política', 11 => 'Contacto' ),
 		'text'    => array(
 			'Nuestro sitio web ofrece un asistente opcional que utiliza inteligencia artificial para responder preguntas sobre nuestros productos, envíos y devoluciones. Sus respuestas se generan automáticamente y pueden contener errores. No toma decisiones sobre ti ni tiene acceso a tus pedidos o a tu cuenta.',
-			'<strong>Qué datos se tratan.</strong> Los mensajes que escribes y las respuestas que recibes. No incluyas datos personales, de pago ni de salud. Para evitar usos indebidos, conservamos también una forma codificada de tu dirección IP durante aproximadamente una hora desde tu último mensaje. Este dato no se envía al proveedor de IA.',
+			'<strong>Qué datos se tratan.</strong> Los mensajes que escribes y las respuestas que recibes. No incluyas datos personales, de pago ni de salud. Para evitar usos indebidos, conservamos también una forma codificada de tu dirección IP, que normalmente se elimina en el plazo aproximado de un día desde tu último mensaje. Este dato no se envía al proveedor de IA.',
 			'<strong>Finalidad y base legal.</strong> Responder a tus preguntas y proteger el servicio frente a usos indebidos — Interés legítimo.',
 			'<strong>Quién los recibe.</strong> Nuestro proveedor, Anthropic Ireland, Limited, trata los mensajes por cuenta nuestra y no puede utilizarlos para entrenar sus modelos. Cuando los datos se transfieren fuera del EEE, se aplican las Cláusulas Contractuales Tipo.',
 			'<strong>Cuánto tiempo se conservan.</strong> No almacenamos las conversaciones en nuestro sitio web. Anthropic elimina los mensajes en un plazo de 30 días, salvo que la ley exija un plazo mayor o que un mensaje se marque conforme a su política de uso, en cuyo caso puede conservarse hasta 2 años.',

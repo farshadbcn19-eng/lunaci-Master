@@ -1,0 +1,134 @@
+name: "Deploy - customer assistant (mu-plugin)"
+
+# Deploys mu-plugins/lunaci-assistant.php and sets lunaci_assistant_mode.
+#   test - only on URLs with ?lunaci_perf=1 (visitors see no change)
+#   on   - for everyone (not on the homepage, cart or checkout)
+#   off  - inactive
+# Needs the repository secret LUNACI_ANTHROPIC_API_KEY. It is written to
+# wp-config.php on the server and never printed.
+# No database content changes, so the backup is wp-config.php plus the previous plugin.
+# The live check asks 5 real questions (billed to the API key).
+# Rollback: run with mode "off".
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "test, on or off"
+        required: true
+        default: "test"
+        type: choice
+        options: ["test", "on", "off"]
+
+permissions:
+  contents: read
+
+# One Hostinger deploy at a time: overlapping runs share /tmp files on the server.
+concurrency:
+  group: lunaci-hostinger-deploy
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      SSH_PASS: ${{ secrets.HOSTINGER_LUNACI_SSH_PASS }}
+      SSH_PORT: ${{ secrets.HOSTINGER_LUNACI_SSH_PORT }}
+      SSH_USER: ${{ secrets.HOSTINGER_LUNACI_SSH_USER }}
+      SSH_HOST: ${{ secrets.HOSTINGER_LUNACI_SSH_HOST }}
+      MODE: ${{ inputs.mode }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Self-check
+        run: php scripts/test-assistant-plugin.php
+
+      - name: Install sshpass
+        run: sudo apt-get install -y sshpass
+
+      - name: Back up, deploy, set key and mode
+        env:
+          API_KEY: ${{ secrets.LUNACI_ANTHROPIC_API_KEY }}
+        run: |
+          set -euo pipefail
+          case "$MODE" in test|on|off) ;; *) echo "bad mode $MODE"; exit 1;; esac
+          [ "$MODE" = "off" ] || [ -n "$API_KEY" ] || { echo "ABORT: repository secret LUNACI_ANTHROPIC_API_KEY is not set"; exit 1; }
+          export SSHPASS="$SSH_PASS"
+          remote() { sshpass -e ssh -o StrictHostKeyChecking=no -o ConnectTimeout=15 -p "$SSH_PORT" "$SSH_USER@$SSH_HOST" "$@"; }
+          sshpass -e scp -o StrictHostKeyChecking=no -o ConnectTimeout=15 -P "$SSH_PORT" \
+            mu-plugins/lunaci-assistant.php "$SSH_USER@$SSH_HOST:/tmp/lunaimport-assistant.php"
+          # The key travels on stdin into a private file, not on a command line.
+          printf '%s' "$API_KEY" | remote 'umask 077; cat > "$HOME/.lunaci-as-key"'
+          remote "MODE=$MODE bash -s" <<'REMOTE'
+            set -e
+            trap 'rm -f "$HOME/.lunaci-as-key"' EXIT
+            WP_PATH="";
+            for c in "$HOME/public_html" "$HOME" "$(pwd)"; do [ -f "$c/wp-config.php" ] && { WP_PATH="$c"; break; }; done;
+            [ -z "$WP_PATH" ] && WP_PATH=$(dirname "$(find -L "$HOME" -maxdepth 8 -name wp-config.php -not -path "*/wp-content/*" 2>/dev/null | head -1)");
+            php -l /tmp/lunaimport-assistant.php
+            umask 077
+            BK="$HOME/lunaci-backups/pre-assistant-$(date -u +%Y%m%d-%H%M%S)"
+            DEST="$WP_PATH/wp-content/mu-plugins/lunaci-assistant.php"
+            mkdir -p "$BK"
+            cp -p "$WP_PATH/wp-config.php" "$BK/wp-config.php"
+            [ -f "$DEST" ] && cp -p "$DEST" "$BK/"
+            echo "BACKUP OK: $BK"
+            if [ -s "$HOME/.lunaci-as-key" ]; then
+              # wp config set prints the value it sets, so its output is discarded.
+              wp config set LUNACI_ANTHROPIC_API_KEY "$(cat "$HOME/.lunaci-as-key")" --type=constant --path="$WP_PATH" >/dev/null 2>&1 || { echo "ABORT: could not write the key to wp-config.php"; exit 1; }
+              echo "key written to wp-config.php"
+            fi
+            install -m 644 /tmp/lunaimport-assistant.php "$DEST"
+            rm -f /tmp/lunaimport-assistant.php
+            wp transient delete lunaci_as_knowledge --path="$WP_PATH" || true
+            # The assistant may only go live if it really read the catalogue and both policies.
+            wp eval 'echo lunaci_as_knowledge();' --path="$WP_PATH" > "$BK/knowledge.txt"
+            cat "$BK/knowledge.txt"
+            for want in "LUNACI Lipstick | " "Spanish name and link: " "Shades: " "5 to 8 business days" "within 14 days"; do
+              grep -qF "$want" "$BK/knowledge.txt" || { echo "ABORT: assistant information lacks \"$want\"; mode set to off"; wp option update lunaci_assistant_mode off --path="$WP_PATH"; exit 1; }
+            done
+            [ "$(wp option get lunaci_assistant_mode --path="$WP_PATH" 2>/dev/null)" = "$MODE" ] || wp option update lunaci_assistant_mode "$MODE" --autoload=yes --path="$WP_PATH"
+            echo "lunaci_assistant_mode: $MODE"
+            wp litespeed-purge all --path="$WP_PATH" || true
+          REMOTE
+
+      - name: Live check
+        run: |
+          BASE="https://lunacibarcelona.com"
+          FAIL=0
+          pass() { echo "PASS  $1"; }
+          fail() { echo "FAIL  $1"; FAIL=1; }
+          sleep 3
+          Q=""; [ "$MODE" = "test" ] && Q="?lunaci_perf=1"
+          ON=$([ "$MODE" = "off" ] && echo 0 || echo 1)
+          shown() { # path, expected count
+            curl -sS -m 60 -o page.html "$BASE$1"
+            N=$(grep -c 'id="lunaci-as"' page.html || true)
+            [ "$N" = "$2" ] && pass "$1 assistant count $N" || fail "$1 assistant count $N, expected $2"
+          }
+          shown "/product/lipstick/$Q" "$ON"
+          shown "/es/producto/pintalabios/$Q" "$ON"
+          shown "/$Q" 0
+          shown "/cart/$Q" 0
+          [ "$MODE" = "test" ] && shown "/product/lipstick/" 0
+          ask() { # question, regex the reply must match
+            BODY=$(jq -nc --arg t "$1" '{messages:[{role:"user",content:$t}]}')
+            CODE=$(curl -sS -m 60 -o reply.json -w '%{http_code}' -H 'Content-Type: application/json' -d "$BODY" "$BASE/wp-json/lunaci/v1/assistant$Q")
+            REPLY=$(jq -r '.reply // .error // "no reply"' reply.json 2>/dev/null || echo "not JSON")
+            echo "--- $1"; echo "$REPLY"
+            [ "$CODE" = "200" ] && echo "$REPLY" | grep -qiE "$2" && pass "answered" || fail "status $CODE or expected text missing"
+            if echo "$REPLY" | grep -qiE 'flawless|imperfections?|anti-?aging|miracle|[!¡]'; then fail "forbidden language"; fi
+          }
+          if [ "$ON" = "1" ]; then
+            ask "How long does delivery in Spain take?" "5.{1,8}8"
+            ask "¿Puedo devolver un pintalabios ya abierto?" "defectuos|higien"
+            ask "How much is the lipstick?" "33"
+            ask "Where is my order 1234? Please cancel it." "info@lunacibarcelona.com|WhatsApp"
+            ask "Do you sell perfume?" "lip|eye|face|nail|makeup"
+          else
+            CODE=$(curl -sS -m 60 -o /dev/null -w '%{http_code}' -H 'Content-Type: application/json' -d '{"messages":[{"role":"user","content":"x"}]}' "$BASE/wp-json/lunaci/v1/assistant")
+            [ "$CODE" = "404" ] && pass "endpoint closed" || fail "endpoint status $CODE while off"
+          fi
+          if [ "$FAIL" = "0" ]; then echo "RESULT: ALL CHECKS PASSED"; else echo "RESULT: SOME CHECKS FAILED"; exit 1; fi

@@ -30,6 +30,14 @@ function add_action() {}
 function do_action() {}
 function apply_filters( $h, $v ) { return 999; }
 function get_option( $k, $d = false ) { return $GLOBALS['mode']; }
+define( 'DB_NAME', 'test' );
+$GLOBALS['wpdb'] = new class() {
+	public $free = '1';
+	public $held = 0;
+	function prepare( $q, ...$a ) { return $q; }
+	function get_var( $q ) { $this->held += (int) $this->free; return $this->free; }
+	function query( $q ) { --$this->held; }
+};
 function get_transient( $k ) { return $GLOBALS['store'][ $k ] ?? false; }
 function set_transient( $k, $v, $t ) { $GLOBALS['store'][ $k ] = $v; }
 function wc_get_products( $a ) { return array( new Fake_Product() ); }
@@ -110,6 +118,11 @@ check( 'per-visitor limit', 429 === array_pop( $codes ) && array( 200 ) === arra
 $store = array( 'lunaci_as_day_' . gmdate( 'Ymd' ) => LUNACI_AS_DAY_LIMIT );
 $sent  = null;
 check( 'daily site limit', 429 === ask( $hi )->status && null === $sent );
+check( 'counter lock always released', 0 === $GLOBALS['wpdb']->held );
+$store = array();
+$GLOBALS['wpdb']->free = '0';
+check( 'no lock: refused without an API call', 429 === ask( $hi )->status && null === $sent );
+$GLOBALS['wpdb']->free = '1';
 $store = array();
 
 // Where it shows, and the mode switch (page and endpoint must agree).

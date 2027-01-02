@@ -1,0 +1,117 @@
+name: "Deploy - Privacy Policy AI assistant section (dry-run / apply / rollback)"
+
+# Runs assets/luna-import/privacy-ai-section.php on /privacy-policy/ and
+# /es/politica-de-privacidad/:
+#   dry-run  - checks both pages and prints the new text; nothing written
+#   apply    - only with "legal_approved" ticked; full backup first, then adds
+#              section 9, renumbers the sections after it, updates the date,
+#              purges cache, live checks
+#   rollback - restores both pages from the last apply
+# Publish together with lunaci_assistant_mode "on" (deploy-assistant.yml).
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "dry-run, apply or rollback"
+        required: true
+        default: "dry-run"
+        type: choice
+        options: ["dry-run", "apply", "rollback"]
+      legal_approved:
+        description: "Our legal adviser has approved this text (needed for apply)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+# One Hostinger deploy at a time: overlapping runs share /tmp files on the server.
+concurrency:
+  group: lunaci-hostinger-deploy
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      SSH_PASS: ${{ secrets.HOSTINGER_LUNACI_SSH_PASS }}
+      SSH_PORT: ${{ secrets.HOSTINGER_LUNACI_SSH_PORT }}
+      SSH_USER: ${{ secrets.HOSTINGER_LUNACI_SSH_USER }}
+      SSH_HOST: ${{ secrets.HOSTINGER_LUNACI_SSH_HOST }}
+      MODE: ${{ inputs.mode }}
+    steps:
+      - name: Require legal approval for apply
+        if: inputs.mode == 'apply' && !inputs.legal_approved
+        run: echo "ABORT - tick legal_approved once the legal adviser has approved the text"; exit 1
+
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Self-check
+        run: php scripts/test-privacy-ai-section.php
+
+      - name: Install sshpass
+        run: sudo apt-get install -y sshpass
+
+      - name: Run (with full backup before apply)
+        run: |
+          set -e
+          case "$MODE" in dry-run|apply|rollback) ;; *) echo "bad mode $MODE"; exit 1;; esac
+          sshpass -p "$SSH_PASS" ssh -o StrictHostKeyChecking=no -o ConnectTimeout=15 -p "$SSH_PORT" "$SSH_USER@$SSH_HOST" 'rm -rf /tmp/privacy-ai-section && mkdir -p /tmp/privacy-ai-section'
+          sshpass -p "$SSH_PASS" scp -o StrictHostKeyChecking=no -o ConnectTimeout=15 -P "$SSH_PORT" \
+            "scripts/db-backup.php" "assets/luna-import/privacy-ai-section.php" \
+            "$SSH_USER@$SSH_HOST:/tmp/privacy-ai-section/"
+          sshpass -p "$SSH_PASS" ssh -o StrictHostKeyChecking=no -o ConnectTimeout=15 -p "$SSH_PORT" "$SSH_USER@$SSH_HOST" "MODE=$MODE"' bash -s' <<'REMOTE'
+            set -e
+            T=/tmp/privacy-ai-section
+            WP_PATH="";
+            for c in "$HOME/public_html" "$HOME" "$(pwd)"; do [ -f "$c/wp-config.php" ] && { WP_PATH="$c"; break; }; done;
+            [ -z "$WP_PATH" ] && WP_PATH=$(dirname "$(find -L "$HOME" -maxdepth 8 -name wp-config.php -not -path "*/wp-content/*" 2>/dev/null | head -1)");
+            php -l $T/privacy-ai-section.php
+            LATEST="$HOME/lunaci-backups/LATEST-privacy-ai-section"
+            if [ "$MODE" = "rollback" ]; then
+              BK=$(cat "$LATEST" 2>/dev/null || true)
+              [ -n "$BK" ] && [ -f "$BK/privacy-ai-section.json" ] || { echo "ABORT: no apply backup found"; exit 1; }
+            elif [ "$MODE" = "apply" ]; then
+              BK="$HOME/lunaci-backups/pre-privacy-ai-section-$(date -u +%Y%m%d-%H%M%S)"
+              mkdir -p "$BK"
+              LIVE=$(wp db tables --all-tables --path="$WP_PATH" | wc -l)
+              LUNACI_BACKUP_FILE="$BK/database.sql.gz" wp eval-file $T/db-backup.php --path="$WP_PATH" || { echo "ABORT: database backup failed"; exit 1; }
+              gzip -t "$BK/database.sql.gz"
+              TABLES=$(zcat "$BK/database.sql.gz" | grep -c "^CREATE TABLE" || true)
+              [ "$TABLES" -ge "$LIVE" ] && [ "$TABLES" -gt 10 ] || { echo "ABORT: backup has $TABLES tables, database has $LIVE"; exit 1; }
+              echo "BACKUP OK: $BK ($TABLES tables)"
+            else
+              BK=$(mktemp -d)
+            fi
+            LUNACI_MODE="$MODE" LUNACI_BACKUP_DIR="$BK" wp eval-file $T/privacy-ai-section.php --path="$WP_PATH"
+            # Only after a successful apply, so a refused second run cannot hide the real backup.
+            [ "$MODE" = "apply" ] && echo "$BK" > "$LATEST"
+            rm -rf $T
+            [ "$MODE" = "dry-run" ] || wp litespeed-purge all --path="$WP_PATH" || true
+          REMOTE
+
+      - name: Live check
+        if: inputs.mode != 'dry-run'
+        run: |
+          sleep 3
+          python3 - <<'PY'
+          import os, re, sys, time, urllib.request
+          applied = os.environ["MODE"] == "apply"
+          fail = 0
+          for path, title, last, word in (
+              ("/privacy-policy/", "9. AI Assistant", "Contact", "Legitimate interest"),
+              ("/es/politica-de-privacidad/", "9. Asistente de IA", "Contacto", "Interés legítimo"),
+          ):
+              req = urllib.request.Request(f"https://lunacibarcelona.com{path}?lc={int(time.time())}", headers={"User-Agent": "Mozilla/5.0 lunaci-check"})
+              page = urllib.request.urlopen(req, timeout=60).read().decode("utf-8", "replace")
+              heads = re.findall(r"<h2[^>]*>(\d+\. [^<]+)</h2>", page)
+              n = 12 if applied else 11
+              ok = [int(h.split(".")[0]) for h in heads] == list(range(1, n + 1)) and heads[-1] == f"{n}. {last}" and (title in heads) == applied and word in page
+              print("PASS " if ok else "FAIL ", path, heads)
+              fail |= not ok
+          print("RESULT: SOME CHECKS FAILED" if fail else "RESULT: ALL CHECKS PASSED")
+          sys.exit(1 if fail else 0)
+          PY
